@@ -90,6 +90,7 @@
     "https://helsing.ai/jobs/5029924101?gh_jid=5029924101": "(Senior) Systems Engineer \u2013 IT Architect",
     "https://helsing.ai/jobs/5042583101?gh_jid=5042583101": "Senior Systems Engineer - Mission System Compute Platform",
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
+    "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
     "https://helsing.ai/jobs/5037050101?gh_jid=5037050101": "Simulation Architect \u2013 Defence & Combat Systems ",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
@@ -164,6 +165,7 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4953598101": "Working Student Procurement (m/f/d)"
   },
   "TYTAN Technologies": {
+    "https://tytantechnologiesgmbh.recruitee.com/o/head-of-industrialisation-fmd": "Head of Industrialisation (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/working-student-flight-log-analysis-software-mfd": "Working Student - Flight Log Analysis Software (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/working-student-data-engineering-mlops-mfd": "Working Student \u2013 Data Engineering & MLOps (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-customer-success-manager-mfd": "Senior Customer Success Manager -  (m/f/d)",
@@ -438,10 +440,7 @@
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/509742": "Junior Bauleiter (m/w/d) im Nahverkehr - Gro\u00dfraum M\u00fcnchen"
   },
   "DLR": {
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-BachelorMasterarbeit-Konzeptstudie-f%C3%BCr-neuartige-Optische-Bodenstationen-%28wmd%29/1460398733/": "Oberpfaffenhofen BachelorMasterarbeit Konzeptstudie f\u00fcr neuartige Optische Bodenstationen (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Bachelor&apos;s-Master&apos;s-thesis-Development-of-a-concept-study-for-novel-optical-ground-stations%28fmd%29/1460398833/": "Oberpfaffenhofen Bachelor&apos;s Master&apos;s thesis Development of a concept study for novel optical ground stations(fmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Informationstechnikerin%2C-Informatikerin-%28wmd%29-IT-Security-Engineering/1438268333/": "Oberpfaffenhofen Informationstechnikerin, Informatikerin (wmd) IT Security Engineering",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Elec_-EngineeringPhysicsComputer-Science-InternshipMaster-Thesis-Student-%28MAC-Methods%29-%28mfd%29/1452946033/": "Oberpfaffenhofen Elec_ EngineeringPhysicsComputer Science InternshipMaster Thesis Student (MAC Methods) (mfd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Topic-Owner-%28wmd%29-Satellitenkommunikation-6G-NTN/1449902433/": "Oberpfaffenhofen Topic Owner (wmd) Satellitenkommunikation 6G NTN",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-for-AI-based-system-dynamics-and-control-engineering/1435325333/": "Oberpfaffenhofen Engineer (fmx) for AI based system dynamics and control engineering",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458268533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
@@ -451,7 +450,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Adaptive-3GPP-Narrowband-Internet-of-Things-%28NB-IoT%29-Access-and-Transmission-%28mfd%29/1449786533/": "Oberpfaffenhofen Master Thesis Adaptive 3GPP Narrowband Internet of Things (NB IoT) Access and Transmission (mfd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ausbildung-zurzum-Elektronikerin-f%C3%BCr-Ger%C3%A4te-und-Systeme-%28wmd%29/1428306833/": "Oberpfaffenhofen Ausbildung zurzum Elektronikerin f\u00fcr Ger\u00e4te und Systeme (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Software-Entw_-von-sicheren-IP-basierten-Protokollen-f%C3%BCr-Satellitenkomm_/1407538133/": "Oberpfaffenhofen Ingenieurin (wmd) Software Entw_ von sicheren IP basierten Protokollen f\u00fcr Satellitenkomm_",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Elektrotechnik-oder-Physik/1452945933/": "Oberpfaffenhofen Masterarbeit (wmd) Elektrotechnik oder Physik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-%28wmd%29-Natur-%2C-Ingenieur-oder-Computerwissenschaften/1454205433/": "Oberpfaffenhofen Studierende (wmd) Natur , Ingenieur oder Computerwissenschaften",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Antennenentwicklung-f%C3%BCr-Satellitennavigation-und-Kommunikation/1453634233/": "Oberpfaffenhofen Ingenieurin (wmd) Antennenentwicklung f\u00fcr Satellitennavigation und Kommunikation",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Student-in-Physics-or-Aerospace-Engineering-for-investigating-multi-aperture-concept/1407550133/": "Oberpfaffenhofen Master Thesis Student in Physics or Aerospace Engineering for investigating multi aperture concept",
@@ -482,7 +480,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Software-development-of-secure-IP-based-protocols-for-satellite-communications/1407538233/": "Oberpfaffenhofen Engineer (fmx) Software development of secure IP based protocols for satellite communications",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-SDR-Prototype-Development-for-CommunicationSurveillance-Systems/1459558633/": "Oberpfaffenhofen Engineer (fmd) SDR Prototype Development for CommunicationSurveillance Systems",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-Antenna-Development-for-Satellite-Navigation-and-Communication/1453634333/": "Oberpfaffenhofen Engineer (fmd) Antenna Development for Satellite Navigation and Communication",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Lokalisierung-von-Signalquellen/1456338833/": "Oberpfaffenhofen Ingenieurin (wmd) Lokalisierung von Signalquellen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Unity-Developer-%28wmd%29/1429045433/": "Oberpfaffenhofen Unity Developer (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458888533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
@@ -499,7 +496,12 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Elastische-%C3%9Cbertragungselemente-in-robotischen-H%C3%A4nden/1423448333/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Elastische \u00dcbertragungselemente in robotischen H\u00e4nden",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-final-year-dissertation-%28mfd%29-Elastic-transmission-elements-in-robotic-hands/1423448433/": "Oberpfaffenhofen Undergraduate and final year dissertation (mfd) Elastic transmission elements in robotic hands",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Dynamische-und-reaktive-Robotermanipulation/1459262933/": "Oberpfaffenhofen Ingenieurin (wmd) Dynamische und reaktive Robotermanipulation",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Dynamic-and-reactive-robotic-manipulation/1459263033/": "Oberpfaffenhofen Engineer (fmx) Dynamic and reactive robotic manipulation"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Dynamic-and-reactive-robotic-manipulation/1459263033/": "Oberpfaffenhofen Engineer (fmx) Dynamic and reactive robotic manipulation",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Elektrotechnik-oder-Physik/1452945933/": "Oberpfaffenhofen Masterarbeit (wmd) Elektrotechnik oder Physik",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Elec_-EngineeringPhysicsComputer-Science-InternshipMaster-Thesis-Student-%28MAC-Methods%29-%28mfd%29/1452946033/": "Oberpfaffenhofen Elec_ EngineeringPhysicsComputer Science InternshipMaster Thesis Student (MAC Methods) (mfd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Lokalisierung-von-Signalquellen/1456338833/": "Oberpfaffenhofen Ingenieurin (wmd) Lokalisierung von Signalquellen",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-BachelorMasterarbeit-Konzeptstudie-f%C3%BCr-neuartige-Optische-Bodenstationen-%28wmd%29/1460398733/": "Oberpfaffenhofen BachelorMasterarbeit Konzeptstudie f\u00fcr neuartige Optische Bodenstationen (wmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Bachelor&apos;s-Master&apos;s-thesis-Development-of-a-concept-study-for-novel-optical-ground-stations%28fmd%29/1460398833/": "Oberpfaffenhofen Bachelor&apos;s Master&apos;s thesis Development of a concept study for novel optical ground stations(fmd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -509,7 +511,6 @@
   },
   "Texas Instruments": {
     "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25020457/": "Production Specialist m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25008344/": "Test Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25011262/": "Mechatroniker/Elektroniker in der Instandhaltung/Wartung m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25011604/": "Equipment Manager m/f/d",
@@ -532,7 +533,8 @@
     "https://careers.ti.com/en/sites/CX/job/25018407/": "Metrology Equipment Technician / Techniker Messtechnik m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018495/": "Validation / Characterization Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018470/": "Analog Design Engineering Intern m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d"
+    "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
+    "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -925,7 +927,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/zerspanungsfachkraft-all-genders-3/": "Zerspanungsfachkraft (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-data-science-/-data-engineering-all-genders/": "Werkstudent Data Science / Data Engineering (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-oberflaechenbeschichtung-08022027-12022027/": "Sch\u00fclerpraktikum Oberfl\u00e4chenbeschichtung 08.02.2027 - 12.02.2027",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-oberflaechenbeschichtung-01022027-05022027/": "Sch\u00fclerpraktikum Oberfl\u00e4chenbeschichtung 01.02.2027 - 05.02.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-oberflaechenbeschichtung-30032027-02042027/": "Sch\u00fclerpraktikum Oberfl\u00e4chenbeschichtung 30.03.2027 - 02.04.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-ki-entwicklung-fuer-multi-agenten-systeme-in-der-triebwerkserprobung-all-genders/": "Werkstudent KI-Entwicklung f\u00fcr Multi-Agenten-Systeme in der Triebwerkserprobung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-abweichungsmangement-all-genders/": "Werkstudent Abweichungsmangement (all genders)",
@@ -989,7 +990,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-im-inhouse-consulting-all-genders/": "Praktikum im Inhouse Consulting (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-elektronik-all-genders/": "Werkstudent Elektronik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/verfahrensfachkraft-all-genders-3/": "Verfahrensfachkraft (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-reporting-risikomanagement-im-bereich-einkauf-all-genders/": "Werkstudent Reporting & Risikomanagement im Bereich Einkauf (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-digitalisierung-im-einkauf-in-der-logistik-all-genders/": "Werkstudent Digitalisierung im Einkauf & in der Logistik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-projektmanagement-process-improvement-digitalization-all-genders/": "Werkstudent Projektmanagement Process Improvement & Digitalization (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/control-systems-engineer-/-electric-drives-all-genders-emosys-gmbh/": "Control Systems Engineer / Electric Drives (all genders) - eMoSys GmbH",
@@ -1012,7 +1012,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-26042027-30042027/": "Sch\u00fclerpraktikum Industriemechanik 26.04.2027 - 30.04.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-19042027-23042027/": "Sch\u00fclerpraktikum Industriemechanik 19.04.2027 - 23.04.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-30032027-02042027/": "Sch\u00fclerpraktikum Industriemechanik 30.03.2027 - 02.04.2027",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-08032027-12032027/": "Sch\u00fclerpraktikum Industriemechanik 08.03.2027 - 12.03.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-manufacturing-engineering-nc-programmierung-all-genders/": "Praktikum Manufacturing Engineering NC-Programmierung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/duales-studium-data-science-und-kuenstliche-intelligenz-fuer-den-start-2027/": "Duales Studium Data Science und K\u00fcnstliche Intelligenz f\u00fcr den Start 2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/duales-studium-informatik-fuer-den-start-2027/": "Duales Studium Informatik f\u00fcr den Start 2027",
