@@ -225,6 +225,9 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-gnc-engineer-mfd": "Senior GNC Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-technician-mfd": "Drone Technician (m/f/d)"
   },
+  "Samsung": {
+    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Marketing---Account-Manager---Display_R122201": "Marketing & Account Manager - Display"
+  },
   "Quantum-Systems": {
     "https://career.quantum-systems.com/o/c-uas-training-demo-expert-mfd": "C-UAS Training & Demo Expert (m/f/d)",
     "https://career.quantum-systems.com/o/customer-solution-manager-mfd-5": "Customer Solution Manager (m/f/d)",
@@ -533,6 +536,15 @@
     "https://careers.ti.com/en/sites/CX/job/25018470/": "Analog Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d"
   },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Application-Debugger-Development-Intern--m-f-d-_JR0287947": "Application Debugger Development Intern (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/AI-RnD-Engineer--XeSS-and-Neural-Graphics--f-m-d-_JR0288914": "AI RnD Engineer, XeSS and Neural Graphics (f/m/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937": "Software Design Engineer Intern for Physical Design (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/System-Debugger-Development-Intern--m-f-d-_JR0287946": "System Debugger Development Intern (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Middleware-Software-Engineering-Intern--m-f-d-_JR0288635": "Middleware Software Engineering Intern (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/AI-Software-Development-Engineer---Neuromorphic-Computing--m-f-d---Fixed-Term-_JR0287336": "AI Software Development Engineer - Neuromorphic Computing (m/f/d) (Fixed-Term)"
+  },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_HRT_Flyer_2026-1.pdf": "Explore HRT \u2197 Fact Sheet \u2193"
@@ -547,6 +559,20 @@
     "https://careers.amd.com/careers-home/jobs/97248": "Principle Agentic Software Developer"
   },
   "BMW Group": {
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201939.html": "Werkstudent Frontendentwicklung &amp; Data Analytics f\u00fcr Zellabsicherung (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201863.html": "Praktikant Typzulassung Gesamtfahrzeug (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201701.html": "Master Thesis Optimierung des E/E-Fehler-Managements (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201523.html": "Werkstudent Produktnachhaltigkeit und Life Cycle Assessment (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201512.html": "Praktikant Gesamtfahrzeugintegration &amp; Projektmanagement (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201511.html": "Praktikant Gesamtfahrzeugarchitektur &amp; Integration (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201462.html": "Praktikant Fahrzeugerprobung Akustik &amp; Schwingungen (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201015.html": "Intern UI/UX Design and App Development in Open Innovation (f/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200808.html": "Nominated Postholder Continuous Airworthiness (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200674.html": "Praktikant Marketing &amp; Kampagnensteuerung (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200661.html": "Praktikant GenAI, Digitalisierung und KI-Agenten (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199805.html": "Praktikant Direkter Einkauf Kunststoff-Exterieur (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199182.html": "Praktikant Digitalisierung und IT-Anwendungen in der Hardwarebudgetplanung (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198840.html": "Praktikant Konstruktion Hochvoltspeicher (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201582.html": "Praktikant Social Media Kommunikation BMW (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201388.html": "Bachelorand Produktionsplanung und Supply Chain Management (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201000.html": "Praktikant CRM, Customer Journey und Vertrieb BMW Welt (w/m/x)",
@@ -716,7 +742,6 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.196999.html": "Praktikant Data Driven Corporate Strategy (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.196510.html": "Praktikant Digitalisierung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.192096.html": "Automobilverk\u00e4ufer Neue Automobile (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.191064.html": "Analyst Kreditw\u00fcrdigkeitspr\u00fcfung im Retailgesch\u00e4ft - Privat &amp; Gewerbe (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199549.html": "Automobilverk\u00e4ufer Neue Automobile (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.191769.html": "Praktikant Physikalische Analytik f\u00fcr Lithiumionen-Batteriezellen (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.191125.html": "Praktikant Verifikationsmanagement Hardware und Fuhrpark (w/m/x)",
@@ -751,7 +776,6 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.189030.html": "Praktikant Produktnachhaltigkeit &amp; \u00d6kobilanz (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199046.html": "Praktikant Marketingkommunikation und Digital Marketing f\u00fcr MINI Deutschland (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198697.html": "Praktikant Konzepte und Grundauslegung elektrische Antriebsmaschine (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198696.html": "Praktikant International Supplier Qualification (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198676.html": "Praktikant GenAI-Algorithmen f\u00fcr Fahrzeugfunktionen (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198675.html": "Praktikant GenAI-Algorithmen f\u00fcr Fahrzeugfunktionen (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198674.html": "Werkstudent Generative KI f\u00fcr Fahrzeugfunktionen (w/m/x)",
@@ -815,12 +839,6 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197386.html": "Praktikant Unternehmensstrategie und Wettbewerbsanalyse (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.193641.html": "Sch\u00fclerpraktikant IT und Wirtschaft (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.179583.html": "Praktikant KI-gest\u00fctzte Softwareentwicklung Fahrzeuginnenraum BMW M (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197200.html": "Praktikant Anlaufmanagement Gesamtfahrzeug (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197169.html": "Praktikant Kundenintegration Design (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.195435.html": "Praktikant Forschung / Entwicklung von Elektrik und Elektronik (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.196862.html": "Werkstudent Budget und Absicherung (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.196772.html": "Praktikant Multiprojektplanung und Personalsteuerung Produktionsstrategie Antrieb (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.196094.html": "Werkstudent Forschung und Entwicklung Gesamtfahrzeug (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.195886.html": "Automobilverk\u00e4ufer MINI (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.194943.html": "Unknown Title",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.194941.html": "Senior Automotive Security Engineer (f/m/x)",
@@ -842,8 +860,7 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.182374.html": "Azubi zum Fachinformatiker f\u00fcr Daten- und Prozessanalyse (w/m/x) - Werk",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.182372.html": "Azubi zum Kaufmann f\u00fcr Digitalisierungsmanagement (w/m/x) - Werk",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.180932.html": "Azubi zum Elektroniker f\u00fcr Automatisierungstechnik (w/m/x) - Werk [25 Pl\u00e4tze]",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.170847.html": "Personensch\u00fctzer Vorstand (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.59620.html": "Sicherheitsfahrer Vorstand (w/m/x)"
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.170847.html": "Personensch\u00fctzer Vorstand (w/m/x)"
   },
   "Stark Defence": {
     "https://stark.jobs.personio.com/job/2736500": "Group Accounting Manager (all genders)",
