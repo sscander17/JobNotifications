@@ -175,7 +175,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/manufacturing-engineer-mfd": "Manufacturing Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-operator-mfd": "Drone Operator (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/production-planner-mfd": "Production Planner (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/aftermarket-services-specialist-mro-lifecycle-support-mfd": "Aftermarket Services Specialist (MRO & Lifecycle Support) (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/internship-business-development-capture-management-mfd": "Internship Business Development & Capture Management (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-embedded-linux-engineer-mfd": "Senior Embedded Linux Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-software-engineer-hardware-in-the-loop-systems-mfd": "Senior Software Engineer, Hardware-in-the-Loop Systems (m/f/d)",
@@ -303,6 +302,7 @@
     "https://career.quantum-systems.com/o/working-student-sales-operations-mfd": "Working Student - Sales Operations  (m/f/d)",
     "https://career.quantum-systems.com/o/working-student-software-engineering-mfd": "Working Student - Software Engineering (m/f/d)",
     "https://career.quantum-systems.com/o/working-student-intern-product-management-air-domain-mfd": "Working Student / Intern - Product Management, Air Domain (m/f/d)",
+    "https://career.quantum-systems.com/o/demand-planner-direct-materials-mfd": "Demand Planner Direct Materials  (m/f/d)",
     "https://career.quantum-systems.com/o/fahrer-mfd-quantum-frontline-industries": "Driver (m/f/d) - Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/erp-specialist-netsuite-mwd": "ERP Specialist \u2013 NetSuite (m/w/d)",
     "https://career.quantum-systems.com/o/junior-technical-buyer-production-equipment-indirect-procurement-mwd": "Junior Technical Buyer- Production Equipment & Indirect Procurement (m/w/d)",
@@ -311,8 +311,7 @@
     "https://career.quantum-systems.com/o/production-quality-specialist-mfd": "Production Quality Specialist  (m/f/d)",
     "https://career.quantum-systems.com/o/production-quality-technician-mfd": "Production Quality Technician (m/f/d)",
     "https://career.quantum-systems.com/o/quality-compliance-manager-mfd": "Quality & Compliance Manager (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-engineer-mfd-ugv": "Quality Engineer (m/f/d) - UGV"
+    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)"
   },
   "Qualcomm": {
     "https://careers.qualcomm.com/careers/job/446719708950-senior-director-sales-m-f-d-tier-i-automotive-munich-germany-qualcomm-munich-germany?domain=qualcomm.com": "Senior Director Sales M F D Tier I Automotive Munich Germany Qualcomm Munich Germany",
@@ -497,12 +496,12 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-final-year-dissertation-%28mfd%29-Elastic-transmission-elements-in-robotic-hands/1423448433/": "Oberpfaffenhofen Undergraduate and final year dissertation (mfd) Elastic transmission elements in robotic hands",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Dynamische-und-reaktive-Robotermanipulation/1459262933/": "Oberpfaffenhofen Ingenieurin (wmd) Dynamische und reaktive Robotermanipulation",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Dynamic-and-reactive-robotic-manipulation/1459263033/": "Oberpfaffenhofen Engineer (fmx) Dynamic and reactive robotic manipulation",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Elektrotechnik-oder-Physik/1452945933/": "Oberpfaffenhofen Masterarbeit (wmd) Elektrotechnik oder Physik",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Elec_-EngineeringPhysicsComputer-Science-InternshipMaster-Thesis-Student-%28MAC-Methods%29-%28mfd%29/1452946033/": "Oberpfaffenhofen Elec_ EngineeringPhysicsComputer Science InternshipMaster Thesis Student (MAC Methods) (mfd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Lokalisierung-von-Signalquellen/1456338833/": "Oberpfaffenhofen Ingenieurin (wmd) Lokalisierung von Signalquellen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-BachelorMasterarbeit-Konzeptstudie-f%C3%BCr-neuartige-Optische-Bodenstationen-%28wmd%29/1460398733/": "Oberpfaffenhofen BachelorMasterarbeit Konzeptstudie f\u00fcr neuartige Optische Bodenstationen (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Bachelor&apos;s-Master&apos;s-thesis-Development-of-a-concept-study-for-novel-optical-ground-stations%28fmd%29/1460398833/": "Oberpfaffenhofen Bachelor&apos;s Master&apos;s thesis Development of a concept study for novel optical ground stations(fmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Elektrotechnik-oder-Physik/1452945933/": "Oberpfaffenhofen Masterarbeit (wmd) Elektrotechnik oder Physik",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Elec_-EngineeringPhysicsComputer-Science-InternshipMaster-Thesis-Student-%28MAC-Methods%29-%28mfd%29/1452946033/": "Oberpfaffenhofen Elec_ EngineeringPhysicsComputer Science InternshipMaster Thesis Student (MAC Methods) (mfd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -896,6 +895,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/it-solution-architect-project-coordinator-all-genders/": "IT Solution Architect & Project Coordinator (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-projektmanagement-in-der-strukturmechanik-all-genders/": "Werkstudent Projektmanagement in der Strukturmechanik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikant-logistikmanagement-und-planung-all-genders/": "Praktikant Logistikmanagement und -planung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-fuehrungskraefteentwicklung-all-genders/": "Werkstudent F\u00fchrungskr\u00e4fteentwicklung (all genders)",
