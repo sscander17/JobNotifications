@@ -265,6 +265,7 @@
     "https://career.quantum-systems.com/o/corporate-development-analyst-mfd": "Corporate Development Analyst (m/f/d)",
     "https://career.quantum-systems.com/o/executive-assistant-to-the-co-ceos-mfd": "Executive Assistant to the Co-CEOs (m/f/d)",
     "https://career.quantum-systems.com/o/group-accountant-mfd-4": "Group Accountant (m/f/d)",
+    "https://career.quantum-systems.com/o/product-manager-edge-ai-swarming-mfd": "Product Manager - Edge AI & Swarming (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-autonomous-trucking-mfd-1": "Product Manager Autonomous Trucking (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-mission-payload-land-mfd": "Product Manager Mission Payload Land (m/f/d)",
     "https://career.quantum-systems.com/o/project-manager-mfd-quantum-frontline-industries": "Project Manager (m/f/d) Quantum Frontline Industries",
@@ -426,7 +427,6 @@
   },
   "Siemens": {
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529637": "Research Scientist \u2013 Generative AI for Physical Systems (F/M/D)",
-    "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527439": "Head (f/m/d) of Forward Deployed AI Engineers for Customer Projects",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529803": "Projektleiter/Bauingenieur (w/m/d) im Stahlbau",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527266": "Agentic AI Architect \"Product\" (f/m/d)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527265": "Senior Agentic AI Infrastructure and Digital Twin Engineer (f/m/d)",
@@ -483,7 +483,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Unity-Developer-%28wmd%29/1429045433/": "Oberpfaffenhofen Unity Developer (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458888533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Informatik-oder-Physik/1439294433/": "Oberpfaffenhofen Masterstudentin (wmd) Informatik oder Physik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Geophysikerin%2C-Meteorologein-%28wmd%29/1439558233/": "Oberpfaffenhofen Geophysikerin, Meteorologein (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Projektleitung-Hoch-und-Tiefbau-%28wmd%29-Region-S%C3%BCd/1460670833/": "Oberpfaffenhofen Projektleitung Hoch und Tiefbau (wmd) Region S\u00fcd",
@@ -501,7 +500,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Elec_-EngineeringPhysicsComputer-Science-InternshipMaster-Thesis-Student-%28MAC-Methods%29-%28mfd%29/1452946033/": "Oberpfaffenhofen Elec_ EngineeringPhysicsComputer Science InternshipMaster Thesis Student (MAC Methods) (mfd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Lokalisierung-von-Signalquellen/1456338833/": "Oberpfaffenhofen Ingenieurin (wmd) Lokalisierung von Signalquellen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-BachelorMasterarbeit-Konzeptstudie-f%C3%BCr-neuartige-Optische-Bodenstationen-%28wmd%29/1460398733/": "Oberpfaffenhofen BachelorMasterarbeit Konzeptstudie f\u00fcr neuartige Optische Bodenstationen (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Bachelor&apos;s-Master&apos;s-thesis-Development-of-a-concept-study-for-novel-optical-ground-stations%28fmd%29/1460398833/": "Oberpfaffenhofen Bachelor&apos;s Master&apos;s thesis Development of a concept study for novel optical ground stations(fmd)"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Bachelor&apos;s-Master&apos;s-thesis-Development-of-a-concept-study-for-novel-optical-ground-stations%28fmd%29/1460398833/": "Oberpfaffenhofen Bachelor&apos;s Master&apos;s thesis Development of a concept study for novel optical ground stations(fmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -895,6 +895,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-projektmanagement-in-der-strukturmechanik-all-genders/": "Werkstudent Projektmanagement in der Strukturmechanik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikant-logistikmanagement-und-planung-all-genders/": "Praktikant Logistikmanagement und -planung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-fuehrungskraefteentwicklung-all-genders/": "Werkstudent F\u00fchrungskr\u00e4fteentwicklung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-chemische-technik-all-genders/": "Praktikum Chemische Technik (all genders)",
@@ -1200,7 +1201,6 @@
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8773?c=career-ohb": "Senior Mechanisms, Mechatronics and Robotics Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8772?c=career-ohb": "Mechanisms, Mechatronics and Robotics Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8408?c=career-ohb": "Informations- und Konfigurationsmanager:in (m/w/d)",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8654?c=career-ohb": "IT System Specialist (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8415?c=career-ohb": "Subcontractor Manager:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7984?c=career-ohb": "Project Controlling and Contracts Manager:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7955?c=career-ohb": "Linux IT System Administrator:in (m/w/d)",
