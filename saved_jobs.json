@@ -5,6 +5,7 @@
     "https://helsing.ai/jobs/5028731101?gh_jid=5028731101": "AI Research Engineer - Reinforcement Learning",
     "https://helsing.ai/jobs/4941957101?gh_jid=4941957101": "AI Research Intern (PhD) \u2013 3D Computer Vision",
     "https://helsing.ai/jobs/5044683101?gh_jid=5044683101": "Associate Programme Manager - Air Defence",
+    "https://helsing.ai/jobs/5012702101?gh_jid=5012702101": "Computational Aerodynamics Engineer",
     "https://helsing.ai/jobs/5044261101?gh_jid=5044261101": "Controller/in - \u00d6ffentliches Preisrecht & Kalkulation (m/w/d)",
     "https://helsing.ai/jobs/5044242101?gh_jid=5044242101": "Controller Public Pricing Law",
     "https://helsing.ai/jobs/4516967101?gh_jid=4516967101": "Deployed AI Engineer",
@@ -162,7 +163,7 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4953598101": "Working Student Procurement (m/f/d)"
   },
   "TYTAN Technologies": {
-    "https://tytantechnologiesgmbh.recruitee.com/o/supply-chain-product-manager-projekteinkauf-mfd": "Supply Chain Product Manager (Projekteinkauf) - (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/senior-supply-chain-product-manager-projekteinkauf-mfd": "Senior Supply Chain Product Manager (Projekteinkauf) - (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/head-of-industrialisation-fmd": "Head of Industrialisation (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-customer-success-manager-mfd": "Senior Customer Success Manager -  (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/working-student-flight-log-analysis-software-mfd": "Working Student - Flight Log Analysis Software (m/f/d)",
@@ -230,7 +231,6 @@
     "https://career.quantum-systems.com/o/learning-experience-architect-mfd": "Learning Experience Architect (m/f/d)",
     "https://career.quantum-systems.com/o/solution-architect-unmanned-systems-mfd": "Solution Architect - Unmanned Systems (m/f/d)",
     "https://career.quantum-systems.com/o/training-manager-mfd-18": "Training Manager (m/f/d)",
-    "https://career.quantum-systems.com/o/training-operations-coordinator-mfd-1": "Training Operations Coordinator (m/f/d)",
     "https://career.quantum-systems.com/o/development-engineer-production-mfd-fokus-hardware": "Development Engineer Production (m/f/d) -  Focus Hardware",
     "https://career.quantum-systems.com/o/electrical-engineer-mfd-8": "Electrical Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/electronics-design-engineer-interceptor-cuas-mfd-1": "Electronics Design Engineer Interceptor C\u2011UAS (m/f/d)",
@@ -508,6 +508,7 @@
     "https://hive-robotics.jobs.personio.com/job/2599098": "Team Assistant / Office Management (m/f/d)"
   },
   "Texas Instruments": {
+    "https://careers.ti.com/en/sites/CX/job/25020603/": "Validation Engineer m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25011262/": "Mechatroniker/Elektroniker in der Instandhaltung/Wartung m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25011604/": "Equipment Manager m/f/d",
@@ -531,8 +532,7 @@
     "https://careers.ti.com/en/sites/CX/job/25018495/": "Validation / Characterization Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018470/": "Analog Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
-    "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
+    "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
