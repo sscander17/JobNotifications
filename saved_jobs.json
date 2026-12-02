@@ -248,9 +248,9 @@
     "https://career.quantum-systems.com/o/security-architect-mfd": "Security Architect (m/f/d)",
     "https://career.quantum-systems.com/o/soc-lead-mfd": "SOC Lead (m/f/d)",
     "https://career.quantum-systems.com/o/digital-marketing-manager-mfd": "Digital Marketing Manager (m/f/d)",
+    "https://career.quantum-systems.com/o/event-logistics-manager-mfd": "Event Logistics Manager (m/f/d)",
     "https://career.quantum-systems.com/o/senior-crm-hubspot-marketing-automation-expert-mfd": "Senior CRM (HubSpot) & Marketing Automation Expert (m/f/d)",
     "https://career.quantum-systems.com/o/social-creative-mfd-concepts-formats": "Social Creative (m/f/d) \u2013 Concepts & Formats",
-    "https://career.quantum-systems.com/o/event-manager-mfd-4": "Template (m/f/d)",
     "https://career.quantum-systems.com/o/commis-de-cuisine-mwd": "Commis de Cuisine (m/w/d)",
     "https://career.quantum-systems.com/o/hardware-electronics-engineer-mfd-droneport": "Hardware Electronics Engineer (m/f/d) - Droneport",
     "https://career.quantum-systems.com/o/head-of-data-protection-mfd": "Head of Data Protection (m/f/d)",
@@ -511,7 +511,6 @@
   },
   "Texas Instruments": {
     "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25008344/": "Test Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25011262/": "Mechatroniker/Elektroniker in der Instandhaltung/Wartung m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25011604/": "Equipment Manager m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25011950/": "Digital Process Solutions Intern m/f/d",
@@ -534,7 +533,8 @@
     "https://careers.ti.com/en/sites/CX/job/25018495/": "Validation / Characterization Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018470/": "Analog Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d"
+    "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
+    "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -884,8 +884,8 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-projektmanagement-in-der-strukturmechanik-all-genders/": "Werkstudent Projektmanagement in der Strukturmechanik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikant-logistikmanagement-und-planung-all-genders/": "Praktikant Logistikmanagement und -planung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-fuehrungskraefteentwicklung-all-genders/": "Werkstudent F\u00fchrungskr\u00e4fteentwicklung (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-manager-gbs-transition-all-genders/": "Senior Manager GBS Transition (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/leitungsstelle-gbs-implementation-lead-all-genders/": "Leitungsstelle: GBS Implementation Lead (all genders)",
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-manager-global-business-services-transition-all-genders/": "Senior Manager Global Business Services Transition (all genders)",
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-manager-global-business-services-implementation-all-genders/": "Senior Manager Global Business Services Implementation (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-chemische-technik-all-genders/": "Praktikum Chemische Technik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/sicherheitskraft-werkschutz-all-genders/": "Sicherheitskraft Werkschutz (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-organisational-architecture-and-design-all-genders/": "Werkstudent Organisational Architecture and Design (all genders)",
