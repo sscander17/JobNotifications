@@ -117,6 +117,7 @@
     "https://helsing.ai/jobs/4995384101?gh_jid=4995384101": "Systems Engineer - Low Observability Testing",
     "https://helsing.ai/jobs/4972262101?gh_jid=4972262101": "Systems Engineer - Space",
     "https://helsing.ai/jobs/4813822101?gh_jid=4813822101": "Systems Engineer V&V - Air",
+    "https://helsing.ai/jobs/5035676101?gh_jid=5035676101": "Systems Engineer V&V, Software & System Integration (Air Domain)",
     "https://helsing.ai/jobs/4995343101?gh_jid=4995343101": "Systems Engineer - Weapon Integration",
     "https://helsing.ai/jobs/4888975101?gh_jid=4888975101": "Technical Lead Engineer, UAV Development",
     "https://helsing.ai/jobs/4948293101?gh_jid=4948293101": "Technical Logistical Support (TLB) Manager",
@@ -498,9 +499,9 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Produktsicherungsmanagerin-%28wmd%29-nach-ECSS-f%C3%BCr-%28Gro%C3%9F-%29Projekte-und-admin_-Projektmanagement/1437986433/": "Oberpfaffenhofen Produktsicherungsmanagerin (wmd) nach ECSS f\u00fcr (Gro\u00df )Projekte und admin_ Projektmanagement",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Software-Entw_-von-sicheren-IP-basierten-Protokollen-f%C3%BCr-Satellitenkomm_/1407538133/": "Oberpfaffenhofen Ingenieurin (wmd) Software Entw_ von sicheren IP basierten Protokollen f\u00fcr Satellitenkomm_",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-%28wmd%29-der-Natur-oder-Geowissenschaften-%28wmd%29/1453745233/": "Oberpfaffenhofen Studierende (wmd) der Natur oder Geowissenschaften (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Assistenz-%28wmd%29-Leitung-des-Sekretariats-Organisation-von-Kampagnen/1462413133/": "Oberpfaffenhofen Assistenz (wmd) Leitung des Sekretariats Organisation von Kampagnen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Antennenentwicklung-f%C3%BCr-Satellitennavigation-und-Kommunikation/1453634233/": "Oberpfaffenhofen Ingenieurin (wmd) Antennenentwicklung f\u00fcr Satellitennavigation und Kommunikation",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-Antenna-Development-for-Satellite-Navigation-and-Communication/1453634333/": "Oberpfaffenhofen Engineer (fmd) Antenna Development for Satellite Navigation and Communication"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-Antenna-Development-for-Satellite-Navigation-and-Communication/1453634333/": "Oberpfaffenhofen Engineer (fmd) Antenna Development for Satellite Navigation and Communication",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Assistenz-%28wmd%29-Leitung-des-Sekretariats-Organisation-von-Kampagnen/1462413133/": "Oberpfaffenhofen Assistenz (wmd) Leitung des Sekretariats Organisation von Kampagnen"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -854,7 +855,6 @@
     "https://jobs.renesas.com/job/principal-eda-engineer-in-munich-by-germany-jid-7347": "Principal EDA Engineer",
     "https://jobs.renesas.com/job/senior-staff-segment-strategy-industrial-and-building-applications-f-m-d-in-munich-germany-jid-7051": "Senior Staff Segment Strategy \u2013 Industrial and Building Applications (f/m/d)",
     "https://jobs.renesas.com/job/partner-channel-manager-emea-in-munich-germany-jid-6991": "Partner Channel Manager (EMEA)",
-    "https://jobs.renesas.com/job/impedance-sensor-application-engineer-f-m-d-in-munich-germany-jid-6938": "Impedance Sensor Application Engineer (f/m/d)",
     "https://jobs.renesas.com/job/principal-technical-leader-for-automotive-systems-power-in-munich-bavaria-germany-jid-6285": "Principal Technical Leader for Automotive Systems Power",
     "https://jobs.renesas.com/job/principal-analog-engineer-intelligent-power-devices-in-munich-germany-jid-6183": "Principal Analog Engineer - Intelligent Power Devices",
     "https://jobs.renesas.com/job/senior-staff-field-applications-engineer-f-m-d-in-munich-germany-jid-4699": "Senior Staff Field Applications Engineer (f/m/d)",
@@ -884,6 +884,8 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-projektmanagement-in-der-strukturmechanik-all-genders/": "Werkstudent Projektmanagement in der Strukturmechanik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikant-logistikmanagement-und-planung-all-genders/": "Praktikant Logistikmanagement und -planung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-fuehrungskraefteentwicklung-all-genders/": "Werkstudent F\u00fchrungskr\u00e4fteentwicklung (all genders)",
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-manager-gbs-transition-all-genders/": "Senior Manager GBS Transition (all genders)",
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/leitungsstelle-gbs-implementation-lead-all-genders/": "Leitungsstelle: GBS Implementation Lead (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-chemische-technik-all-genders/": "Praktikum Chemische Technik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/sicherheitskraft-werkschutz-all-genders/": "Sicherheitskraft Werkschutz (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-organisational-architecture-and-design-all-genders/": "Werkstudent Organisational Architecture and Design (all genders)",
