@@ -149,7 +149,6 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4828818101": "Senior Systems Engineer (m/f/d) Systems Engineering",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5030351101": "Senior Trade Compliance Expert, Export  Control (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4975246101": "Staff Embedded Software Engineer (m/f/d), Safety & Security Platform ",
-    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4875205101": "Staff Engineer, Robotics Perception (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4875188101": "Staff Engineer, Sensor Fusion & Localization (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4975306101": "Staff Firmware Engineer (m/f/d), Platform R&D",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4999879101": "Staff Safety Engineer (m/f/d) Safety Engineering",
@@ -522,6 +521,14 @@
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
   },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Application-Debugger-Development-Intern--m-f-d-_JR0287947": "Application Debugger Development Intern (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/AI-RnD-Engineer--XeSS-and-Neural-Graphics--f-m-d-_JR0288914": "AI RnD Engineer, XeSS and Neural Graphics (f/m/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937": "Software Design Engineer Intern for Physical Design (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Middleware-Software-Engineering-Intern--m-f-d-_JR0288635": "Middleware Software Engineering Intern (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/AI-Software-Development-Engineer---Neuromorphic-Computing--m-f-d---Fixed-Term-_JR0287336": "AI Software Development Engineer - Neuromorphic Computing (m/f/d) (Fixed-Term)"
+  },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_HRT_Flyer_2026-1.pdf": "Explore HRT \u2197 Fact Sheet \u2193"
@@ -536,8 +543,12 @@
     "https://careers.amd.com/careers-home/jobs/97248": "Principle Agentic Software Developer"
   },
   "BMW Group": {
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202451.html": "Praktikant Data Analytics &amp; Financial Steering (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202265.html": "Praktikant Digitale Marketingkommunikation BMW Deutschland (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202197.html": "Praktikant HR Services (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202172.html": "Praktikant Direkter Einkauf und strategisches Lieferantenmanagement (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202171.html": "Praktikant Direkter Einkauf und strategisches Lieferantenmanagement (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202054.html": "Automobilverk\u00e4ufer MINI (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200281.html": "Praktikant Immobilienmanagement und Immobilientransaktionen (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202289.html": "Praktikant MINI Produktmanagement Editionen und Produktimpulse (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202267.html": "Praktikant Marketingkommunikation und Customer Support Marketing (w/m/x)",
@@ -871,6 +882,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/masterarbeit-physics-informed-machine-learning/": "Masterarbeit Physics-Informed Machine Learning",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/verfahrensfachkraft-pruefaetzen-all-genders/": "Verfahrensfachkraft Pr\u00fcf\u00e4tzen  (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-fuer-militaerische-support-systeme-all-genders/": "Werkstudent f\u00fcr milit\u00e4rische Support Systeme (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/lead-engineer-testing-verification-all-genders-emosys-gmbh/": "Lead Engineer Testing & Verification (all genders) - eMoSys GmbH",
@@ -1197,6 +1209,7 @@
     "https://jobs.ashbyhq.com/munich-electrification/5b6595f3-389f-401e-b308-c8f6ae49ddb6": "Principal Software Engineer (C/C++) (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/e94ef6e0-6c2d-4901-a931-32b772b1bc62": "Product Manager (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/bcc4cef8-4e5f-4613-a355-d2b0f30e3bf4": "Putzhilfe/Reinigungskraft (f/m/d)",
+    "https://jobs.ashbyhq.com/munich-electrification/f0fbe407-4ebf-4eb5-a6e2-c34781460ff4": "Senior Manager \u2013 Business Development (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/582e0573-0aac-4fb2-8b4c-ed10e8a11b0a": "Senior Sales Manager (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/f4d4c43d-d727-48c9-a5e6-ae95e6b16266": "Working Student - Microfactory (f/m/d)"
   }
