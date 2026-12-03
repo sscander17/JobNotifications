@@ -55,7 +55,6 @@
     "https://helsing.ai/jobs/4948277101?gh_jid=4948277101": "Obsolescence Manager ",
     "https://helsing.ai/jobs/4947489101?gh_jid=4947489101": "Optical Sensing Test Engineer",
     "https://helsing.ai/jobs/4862537101?gh_jid=4862537101": "Procurement Project Manager",
-    "https://helsing.ai/jobs/4788891101?gh_jid=4788891101": "Production Engineer - Software Integration",
     "https://helsing.ai/jobs/4947377101?gh_jid=4947377101": "Product Manager, Autonomous Systems Command & Control",
     "https://helsing.ai/jobs/5034019101?gh_jid=5034019101": "Product Manager - Autonomy ",
     "https://helsing.ai/jobs/4999686101?gh_jid=4999686101": "Product Manager \u2013 Perception & Sensor Fusion - Air",
@@ -92,8 +91,8 @@
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
     "https://helsing.ai/jobs/5037050101?gh_jid=5037050101": "Simulation Architect \u2013 Defence & Combat Systems ",
-    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -270,6 +269,7 @@
     "https://career.quantum-systems.com/o/bid-proposal-manager-mfd-5": "Bid & Proposal Manager (m/f/d)",
     "https://career.quantum-systems.com/o/capture-market-intelligence-manager-mfd": "Capture & Market Intelligence Manager (m/f/d)",
     "https://career.quantum-systems.com/o/content-knowledge-base-manager-mfd": "Content & Knowledge Base Manager (m/f/d)",
+    "https://career.quantum-systems.com/o/head-of-governmental-relations-germany-mfd": "Head of Governmental Relations Germany (m/f/d)",
     "https://career.quantum-systems.com/o/manager-strategic-partnerships-mfd": "Manager Strategic Partnerships (m/f/d)",
     "https://career.quantum-systems.com/o/project-management-office-coordinator-mfd-1": "Project Management Office Coordinator (m/f/d)",
     "https://career.quantum-systems.com/o/sales-operations-manager-mfd-1": "Sales Operations Manager (m/f/d)",
@@ -323,6 +323,7 @@
     "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4940749101": "Chief Quality  Inspector (m/f/d)",
     "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4976524101": "Fluid Systems Engineer (f/m/d)",
     "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4943578101": "Mechanical Design & Routing Engineer (m/w/d)",
+    "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4933835101": "Mechanisms Design Engineer (m/f/d)",
     "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4940784101": "NDT Inspector (m/f/d)",
     "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4857035101": "Recovery Operations Engineer (m/f/d)",
     "https://job-boards.eu.greenhouse.io/isaraerospace/jobs/4802021101": "Working Student, Ground Systems (m/f/d)"
@@ -521,14 +522,6 @@
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
   },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Application-Debugger-Development-Intern--m-f-d-_JR0287947": "Application Debugger Development Intern (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/AI-RnD-Engineer--XeSS-and-Neural-Graphics--f-m-d-_JR0288914": "AI RnD Engineer, XeSS and Neural Graphics (f/m/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Software-Design-Engineer-Intern-for-Physical-Design--m-f-d-_JR0288937": "Software Design Engineer Intern for Physical Design (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Middleware-Software-Engineering-Intern--m-f-d-_JR0288635": "Middleware Software Engineering Intern (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/AI-Software-Development-Engineer---Neuromorphic-Computing--m-f-d---Fixed-Term-_JR0287336": "AI Software Development Engineer - Neuromorphic Computing (m/f/d) (Fixed-Term)"
-  },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_HRT_Flyer_2026-1.pdf": "Explore HRT \u2197 Fact Sheet \u2193"
@@ -549,7 +542,9 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202172.html": "Praktikant Direkter Einkauf und strategisches Lieferantenmanagement (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202171.html": "Praktikant Direkter Einkauf und strategisches Lieferantenmanagement (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202054.html": "Automobilverk\u00e4ufer MINI (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200896.html": "Intern Artificial Intelligence and Multi-Agent Systems (f/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200281.html": "Praktikant Immobilienmanagement und Immobilientransaktionen (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.191484.html": "Kundenberater Banking (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202289.html": "Praktikant MINI Produktmanagement Editionen und Produktimpulse (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202267.html": "Praktikant Marketingkommunikation und Customer Support Marketing (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202266.html": "Praktikant Digitale Marketingkommunikation BMW Deutschland (w/m/x)",
