@@ -538,8 +538,10 @@
   },
   "BMW Group": {
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202451.html": "Praktikant Data Analytics &amp; Financial Steering (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202313.html": "Werkstudentent\u00e4tigkeit im Bereich Projekt Next Generation Leasing and Loan (NGL&amp;L)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202265.html": "Praktikant Digitale Marketingkommunikation BMW Deutschland (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202197.html": "Praktikant HR Services (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202195.html": "Praktikant Technische Regulatorik Hochvoltspeicher (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202172.html": "Praktikant Direkter Einkauf und strategisches Lieferantenmanagement (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202171.html": "Praktikant Direkter Einkauf und strategisches Lieferantenmanagement (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202054.html": "Automobilverk\u00e4ufer MINI (w/m/x)",
@@ -877,6 +879,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstoffpruefer-metallografie-fuer-die-produktions-und-prozesskontrolle-all-genders/": "Werkstoffpr\u00fcfer Metallografie f\u00fcr die Produktions- und Prozesskontrolle (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/masterarbeit-physics-informed-machine-learning/": "Masterarbeit Physics-Informed Machine Learning",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/verfahrensfachkraft-pruefaetzen-all-genders/": "Verfahrensfachkraft Pr\u00fcf\u00e4tzen  (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-fuer-militaerische-support-systeme-all-genders/": "Werkstudent f\u00fcr milit\u00e4rische Support Systeme (all genders)",
@@ -902,7 +905,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-hr-operations-betreuung-von-auszubildenden-all-genders/": "Praktikum HR Operations: Betreuung von Auszubildenden (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-hr-operations-betreuung-von-auszubildenden-all-genders/": "Werkstudent HR Operations: Betreuung von Auszubildenden (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/masterarbeit-effiziente-cfd-modellierung-komplexer-brennkammer-kuehlsysteme-mittels-poroeser-medien/": "Masterarbeit: Effiziente CFD-Modellierung komplexer Brennkammer-K\u00fchlsysteme mittels por\u00f6ser Medien",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstoffpruefer-metallografie-fuer-die-produktions-und-prozesskontrolle-all-genders/": "Werkstoffpr\u00fcfer Metallografie f\u00fcr die Produktions- und Prozesskontrolle (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/zerspanungsfachkraft-all-genders-1/": "Zerspanungsfachkraft (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/zerspanungsfachkraft-all-genders-2/": "Zerspanungsfachkraft (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/hr-it-architekt-all-genders/": "HR IT Architekt (all genders)",
@@ -1074,8 +1076,7 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5007210101": "Staff Software Engineer - Computer Graphics for the Web (WebGL/WebGPU) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4933317101": "Team Lead Embedded Software (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4908211101": "Team Lead / Manager Production  (F/M/D)",
-    "https://job-boards.eu.greenhouse.io/navvis/jobs/4917473101": "Team Lead, System Software/UI - Embedded Linux, ROS, C++ (F/M/D)",
-    "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101": "Working Student \u2013 Legal Operations (F/M/D)"
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/4917473101": "Team Lead, System Software/UI - Embedded Linux, ROS, C++ (F/M/D)"
   },
   "Nvidia": {
     "https://jobs.nvidia.com/careers/job/893393180408-senior-quantum-algorithm-researcher-remote-uk?domain=nvidia.com": "Senior Quantum Algorithm Researcher Remote Uk",
