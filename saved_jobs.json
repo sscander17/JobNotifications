@@ -163,10 +163,10 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-hr-business-partner-mfd": "Senior HR Business Partner (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-supply-chain-product-manager-projekteinkauf-mfd": "Senior Supply Chain Product Manager (Projekteinkauf) - (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/head-of-industrialisation-fmd": "Head of Industrialisation (f/m/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/senior-customer-success-manager-mfd": "Senior Customer Success Manager -  (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/working-student-flight-log-analysis-software-mfd": "Working Student - Flight Log Analysis Software (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/head-of-supply-chain-fmd": "Head of Supply Chain (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/haustechniker-technischer-hausmeister-mfd": "Haustechniker / Technischer Hausmeister (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/senior-field-support-manager-mfd": "Senior Field Support Manager -  (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-industrial-engineering-mfd": "Senior Industrial Engineering (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/manufacturing-engineer-mfd": "Manufacturing Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-operator-mfd": "Drone Operator (m/f/d)",
@@ -189,7 +189,7 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/uav-systems-engineer-propulsion-actuation-mfd": "UAV Systems Engineer - Propulsion & Actuation (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/hr-business-partner-mfd": "HR Business Partner (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-hr-operations-process-specialist-mfd": "Senior HR Operations & Process Specialist (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/customer-success-manager-land-domain-mfd": "Customer Success Manager - Land Domain (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/field-support-manager-land-domain-mfd": "Field Support Manager - Land Domain (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/controls-engineer-gis-ground-infrastructure-system-mfd": "Controls Engineer - GIS (Ground Infrastructure System) (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/office-manager-part-time-mfd": "Office Manager (Part-Time) - (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-backend-engineer-engineering-manufacturing-systems-fmd": "Senior Backend Engineer - Engineering & Manufacturing Systems (f/m/d)",
@@ -295,10 +295,10 @@
     "https://career.quantum-systems.com/o/hse-manager-mfd": "HSE Manager (m/f/d)",
     "https://career.quantum-systems.com/o/junior-technical-buyer-production-equipment-indirect-procurement-mwd": "Junior Technical Buyer- Production Equipment & Indirect Procurement (m/w/d)",
     "https://career.quantum-systems.com/o/logistikmitarbeiter-mfd-ugv": "Logistics Technician (m/f/d) - UGV",
+    "https://career.quantum-systems.com/o/operational-buyer-mfd-3": "Operational Buyer   (m/f/d)",
     "https://career.quantum-systems.com/o/order-processing-and-export-manager-mfd-5": "Order Processing and Export Manager (m/f/d)",
     "https://career.quantum-systems.com/o/production-quality-specialist-mfd": "Production Quality Specialist  (m/f/d)",
-    "https://career.quantum-systems.com/o/production-quality-technician-mfd": "Production Quality Technician (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-compliance-manager-mfd": "Quality & Compliance Manager (m/f/d)"
+    "https://career.quantum-systems.com/o/production-quality-technician-mfd": "Production Quality Technician (m/f/d)"
   },
   "Qualcomm": {
     "https://careers.qualcomm.com/careers/job/446719814300-senior-staff-engineer-technical-standards-%E2%80%93-wired-data-center-qualcomm-remote-germany-munich-remote-germany?domain=qualcomm.com": "Senior Staff Engineer Technical Standards \u2013 Wired Data Center Qualcomm Remote Germany Munich Remote Germany",
@@ -466,7 +466,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Computer-Scientist-%28fmx%29-specialized-in-AI-methods-for-software-quality-assurance-in-space-systems/1433340033/": "Oberpfaffenhofen Computer Scientist (fmx) specialized in AI methods for software quality assurance in space systems",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Zonale-Kommunikationsarchitektur-f%C3%BCr-robotische-H%C3%A4nde/1423443633/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Zonale Kommunikationsarchitektur f\u00fcr robotische H\u00e4nde",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Projektleitung-Hoch-und-Tiefbau-%28wmd%29-Region-S%C3%BCd/1460670833/": "Oberpfaffenhofen Projektleitung Hoch und Tiefbau (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458268533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458888533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Semantisch-orientierte-PHY-Techniken-f%C3%BCr-Kommunikation-in-Drohnenschw%C3%A4rmen/1419818233/": "Oberpfaffenhofen Masterarbeit (wmd) Semantisch orientierte PHY Techniken f\u00fcr Kommunikation in Drohnenschw\u00e4rmen",
@@ -481,7 +480,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Bachelorarbeit-%28wmd%29-Softwareentwicklung-im-Bereich-Netzwerktechnik/1419814833/": "Oberpfaffenhofen Master Bachelorarbeit (wmd) Softwareentwicklung im Bereich Netzwerktechnik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ausbildung-zurzum-Industriemechanikerin-%28wmd%29/1428305433/": "Oberpfaffenhofen Ausbildung zurzum Industriemechanikerin (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-dissertation-project-%28mfd%29-Zonal-communication-architecture-for-robotic-hands/1423443733/": "Oberpfaffenhofen Undergraduate and dissertation project (mfd) Zonal communication architecture for robotic hands"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-dissertation-project-%28mfd%29-Zonal-communication-architecture-for-robotic-hands/1423443733/": "Oberpfaffenhofen Undergraduate and dissertation project (mfd) Zonal communication architecture for robotic hands",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Projektleitung-Hoch-und-Tiefbau-%28wmd%29-Region-S%C3%BCd/1460670833/": "Oberpfaffenhofen Projektleitung Hoch und Tiefbau (wmd) Region S\u00fcd"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -516,6 +516,33 @@
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
   },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)"
+  },
+  "Analog Devices": {
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Senior-Principal-Account-Manager--Field-Sales_R267378": "Senior Principal Account Manager, Field Sales",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Engineer--Field-Applications_R269194": "Staff Engineer, Field Applications",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Account-Manager--Field-Sales_R269193": "Account Manager, Field Sales",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086": "RF & Embedded Software Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Associate-Engineer--Field-Sales_R267396": "Associate Engineer, Field Sales",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Engineer--Field-Applications-Engineer_R267550": "Engineer, Field Applications Engineer",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Engineer--System-Applications-Engineer_R262714": "System Applications Engineer",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Field-Robotics-Systems-Engineer_R267553": "Field Sales Engineer - Robotics",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Associate-Field-Applications-Engineer--Digital-Healthcare_R268084": "Associate Field Applications Engineer, Digital Healthcare",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/NCG---Business-FAE-Track_R267693": "NCG - Business FAE Track",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/NCG---System-Platform-FAE-Track_R267692": "NCG - System Platform FAE Track",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Analog-Design-Engineering-Intern_R267032-1": "Analog Design Engineering Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Senior-Director--DataX-Business---Ecosystem_R267244": "Senior Director, DataX Business & Ecosystem",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Applications-Engineering---Field-Applications-Intern_R267087": "Applications Engineering - Field Applications Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Field-Sales-Engineer_R267485": "Field Sales Engineer",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Engineer--Field-Applications_R267209": "Staff Engineer, Field Applications",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Principal-AI--ML-Robotics-Engineer---Environmental-Perception_R267084": "Principal AI/ ML Robotics Engineer - Environmental Perception",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/FY27-Engineering-Graduate--Field-Applications-_R266836": "FY27 Graduate Field Applications Engineer",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Limerick/Design-Analysis-Enablement-Engineer_R266599": "CAD Engineer - Mixed Signal Simulations",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/FY27-Electronic-Engineering-Graduate-Opportunities_R266924": "FY27 Electronic Engineering Graduate Opportunities",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/FY27-Field-Applications-Engineer-Intern_R266838": "FY27 Field Applications Engineer Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Customer-System-Measurement-Engineer_R265671": "Staff ATE Customer System Measurement Engineer"
+  },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_HRT_Flyer_2026-1.pdf": "Explore HRT \u2197 Fact Sheet \u2193"
@@ -532,6 +559,9 @@
     "https://careers.amd.com/careers-home/jobs/97248": "Principle Agentic Software Developer"
   },
   "BMW Group": {
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202671.html": "Praktikant KI-gest\u00fctzte Softwareentwicklung und GitHub Copilot bei BMW (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202205.html": "Praktikant Sales Operations Internationaler Vertrieb Sonderkunden (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201023.html": "Praktikant Automatisierung und Digitalisierung in der Logistik (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202456.html": "Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202410.html": "Praktikant Teileversorgung Hochvoltspeicher und Elektrifizierung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201979.html": "Praktikant Interne Kommunikation Produktion Antriebsmaschinen (w/m/x)",
@@ -762,7 +792,6 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199198.html": "Praktikant Marketing BMW Group Financial Services (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198553.html": "Praktikant Fahrzeugfunktionen und Datenanalyse (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198516.html": "Praktikant Projektmanagement 4- und 6-Zylinder Fahrzeuge BMW Motorrad (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198433.html": "Praktikant Internationaler Vertrieb und Marketing (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197925.html": "Praktikant Hochvoltspeicheranalyse (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197903.html": "Praktikant Mechanische Werkstoffpr\u00fcfung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199470.html": "Praktikant Digitalisierung und Agentic AI in der Produktion (w/m/x)",
@@ -797,7 +826,6 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.194622.html": "Praktikant Softwareentwicklung und Full-Stack Webentwicklung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198386.html": "Praktikant Produktion Hochvoltspeicher (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197641.html": "Praktikant Hochvoltspeicherentwicklung (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198406.html": "Praktikant BMW Golfsport Team (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197792.html": "Praktikant Interne Kommunikation Technische Planung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197639.html": "Praktikant Konstruktion elektrischer Energiespeicher (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197638.html": "Praktikant Hochvoltspeicherentwicklung (w/m/x)",
@@ -818,11 +846,6 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197131.html": "Praktikant Steuern und Finanzen (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.191035.html": "Praktikant Operative Instandhaltung und Vorrichtungsbau (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.196695.html": "Werkstudent Web Development KPI Evaluation - Autonomous Driving (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197379.html": "Praktikant Optimierung von Baukastenvarianten (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197288.html": "Praktikant KI-Anwendungen und Digitalisierung in der Qualit\u00e4tspr\u00fcfung von Hochvoltspeichern (m/w/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197271.html": "Praktikant Produktion und Strategie Hochvolt-Speicher (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.195443.html": "Thesis End-to-End Autonomous Driving (f/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.191882.html": "Intern Sales Funnel Management Region Europe (f/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.165673.html": "Syndikusrechtsanwalt (w/m/x) Soft IP",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197472.html": "Sch\u00fclerpraktikant Fertigungs-, Werkzeug-, und Zerspanungsmechaniker (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197465.html": "Sch\u00fclerpraktikant Elektroniker und Mechatroniker (w/m/x)",
@@ -851,10 +874,7 @@
     "https://jobs.renesas.com/job/staff-strategic-account-manager-in-munich-by-germany-jid-7605": "Staff Strategic Account Manager",
     "https://jobs.renesas.com/job/principal-product-definition-engineer-f-m-d-in-munich-by-germany-jid-7365": "Principal Product Definition Engineer (f/m/d)",
     "https://jobs.renesas.com/job/graduate-junior-technical-sales-engineer-f-m-d-in-munich-germany-jid-7407": "Graduate/Junior Technical Sales Engineer (f/m/d)",
-    "https://jobs.renesas.com/job/account-manager-new-logo-german-speaking-w-m-d-in-munich-by-germany-jid-6371": "Account Manager - New Logo (German speaking, w/m/d)",
-    "https://jobs.renesas.com/job/account-manager-new-logo-italian-or-french-speaking-in-munich-by-germany-jid-7175": "Account Manager - New Logo (Italian or French speaking)",
     "https://jobs.renesas.com/job/principal-eda-engineer-in-munich-by-germany-jid-7347": "Principal EDA Engineer",
-    "https://jobs.renesas.com/job/partner-channel-manager-emea-in-munich-germany-jid-6991": "Partner Channel Manager (EMEA)",
     "https://jobs.renesas.com/job/principal-technical-leader-for-automotive-systems-power-in-munich-bavaria-germany-jid-6285": "Principal Technical Leader for Automotive Systems Power",
     "https://jobs.renesas.com/job/principal-analog-engineer-intelligent-power-devices-in-munich-germany-jid-6183": "Principal Analog Engineer - Intelligent Power Devices"
   },
