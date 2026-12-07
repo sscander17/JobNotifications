@@ -170,8 +170,8 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/manufacturing-engineer-mfd": "Manufacturing Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/production-planner-mfd": "Production Planner (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/aftermarket-services-specialist-mro-lifecycle-support-mfd": "Aftermarket Services Specialist (MRO & Lifecycle Support) (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/cyber-security-engineer-mfd": "Cyber Security Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/internship-business-development-capture-management-mfd": "Internship Business Development & Capture Management (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/cyber-security-engineer-mfd": "Cyber Security Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/business-apps-automation-lead-mfd": "Business apps & Automation Lead (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-software-engineer-hardware-in-the-loop-systems-mfd": "Senior Software Engineer, Hardware-in-the-Loop Systems (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/infrastructure-cloud-lead-mfd": "Infrastructure & Cloud Lead (m/f/d)",
@@ -180,7 +180,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/growth-manager-baltics-mfd": "Growth Manager - BALTICS (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-propulsion-performance-engineer-mfd": "Senior Propulsion & Performance Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/aircraft-designer-mfd": "Aircraft Designer (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/uav-systems-engineer-sensors-mfd": "UAV Systems Engineer - Sensors (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/hr-business-partner-mfd": "HR Business Partner (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-hr-operations-process-specialist-mfd": "Senior HR Operations & Process Specialist (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/field-support-manager-land-domain-mfd": "Field Support Manager - Land Domain (m/f/d)",
@@ -207,7 +206,6 @@
     "https://career.quantum-systems.com/o/solution-architect-unmanned-systems-mfd": "Solution Architect - Unmanned Systems (m/f/d)",
     "https://career.quantum-systems.com/o/training-manager-mfd-18": "Training Manager (m/f/d)",
     "https://career.quantum-systems.com/o/development-engineer-production-mfd-fokus-hardware": "Development Engineer Production (m/f/d) -  Focus Hardware",
-    "https://career.quantum-systems.com/o/electrical-engineer-mfd-8": "Electrical Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/electronics-design-engineer-interceptor-cuas-mfd-1": "Electronics Design Engineer Interceptor C\u2011UAS (m/f/d)",
     "https://career.quantum-systems.com/o/flight-test-field-systems-engineer-cuas-mfd": "Flight Test & Field Systems Engineer C\u2011UAS (m/f/d)",
     "https://career.quantum-systems.com/o/hardware-electronics-engineer-mfd-droneport": "Hardware Electronics Engineer (m/f/d) - Droneport",
@@ -500,9 +498,6 @@
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
   },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)"
-  },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_HRT_Flyer_2026-1.pdf": "Explore HRT \u2197 Fact Sheet \u2193"
@@ -520,7 +515,11 @@
   },
   "BMW Group": {
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202671.html": "Praktikant KI-gest\u00fctzte Softwareentwicklung und GitHub Copilot bei BMW (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202447.html": "Praktikant Marketing MINI Region Europe (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202259.html": "Praktikant Bereichsentwicklung Einkauf Indirekt, Digital und Rohstoffe (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202241.html": "Praktikant International Sales MINI (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202205.html": "Praktikant Sales Operations Internationaler Vertrieb Sonderkunden (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201619.html": "Praktikant Performance Data &amp; Analytics im internationalen Vertrieb (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201023.html": "Praktikant Automatisierung und Digitalisierung in der Logistik (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202456.html": "Werkstudent Datenerfassung und Data Engineering in der Fahrzeugentwicklung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202410.html": "Praktikant Teileversorgung Hochvoltspeicher und Elektrifizierung (w/m/x)",
@@ -755,7 +754,6 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197925.html": "Praktikant Hochvoltspeicheranalyse (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197903.html": "Praktikant Mechanische Werkstoffpr\u00fcfung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199470.html": "Praktikant Digitalisierung und Agentic AI in der Produktion (w/m/x)",
-    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.198910.html": "Praktikant Gesch\u00e4ftsentwicklung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.197049.html": "Praktikant Robotik und Logistiksimulation (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199308.html": "Praktikant Einkauf Klimatisierung und Thermomanagement (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199177.html": "Praktikant Internationale Zollstrategie und Au\u00dfenhandel (w/m/x)",
@@ -1037,7 +1035,6 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4987145101": "Business Intelligence Analyst (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4904613101": "Calibration Engineer (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4940422101": "Full-Stack Software Engineer (F/M/D) ",
-    "https://job-boards.eu.greenhouse.io/navvis/jobs/5003319101": "IFRS Group Reporting & Consolidation Specialist (F/M/D) ",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4879815101": "Product Manager, SaaS (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4723895101": "Senior Cloud Software Engineer  (Python & AWS) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4932274101": "Senior Full Stack Software Engineer - Angular/Typescript/Python + Robotics Backend (F/M/D) ",
