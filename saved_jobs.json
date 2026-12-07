@@ -5,6 +5,7 @@
     "https://helsing.ai/jobs/5028731101?gh_jid=5028731101": "AI Research Engineer - Reinforcement Learning",
     "https://helsing.ai/jobs/4941957101?gh_jid=4941957101": "AI Research Intern (PhD) \u2013 3D Computer Vision",
     "https://helsing.ai/jobs/5044683101?gh_jid=5044683101": "Associate Programme Manager - Air Defence",
+    "https://helsing.ai/jobs/5059749101?gh_jid=5059749101": "Computational Aerodynamics Engineer",
     "https://helsing.ai/jobs/5044261101?gh_jid=5044261101": "Controller/in - \u00d6ffentliches Preisrecht & Kalkulation (m/w/d)",
     "https://helsing.ai/jobs/5044242101?gh_jid=5044242101": "Controller Public Pricing Law",
     "https://helsing.ai/jobs/4516967101?gh_jid=4516967101": "Deployed AI Engineer",
@@ -155,8 +156,7 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5006373101": "Staff V&V Engineer (m/f/d), E/E Development",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5024800101": "Technical Program Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4967694101": "Tender Manager (m/f/d)",
-    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5047129101": "Trade Compliance Specialist (m/f/d)",
-    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4953598101": "Working Student Procurement (m/f/d)"
+    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5047129101": "Trade Compliance Specialist (m/f/d)"
   },
   "TYTAN Technologies": {
     "https://tytantechnologiesgmbh.recruitee.com/o/ground-to-air-missile-guidance-engineer-mfd": "Ground-to-Air Missile Guidance Engineer (m/f/d)",
@@ -424,7 +424,6 @@
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527266": "Agentic AI Architect \"Product\" (f/m/d)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527265": "Senior Agentic AI Infrastructure and Digital Twin Engineer (f/m/d)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527264": "Senior Agentic AI Software Integration Engineer (f/m/d)",
-    "https://jobs.siemens.com/en_US/externaljobs/JobDetail/521732": "Werkstudent (w/m/d) Requirements Management",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523585": "Inbetriebsetzungsspezialist (w/m/d) f\u00fcr Geb\u00e4udeautomation",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/523584": "Systeminbetriebsetzer (w/m/d) in Geb\u00e4udetechnik f\u00fcr Mess-, Steuer- und Regelungstechnik",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/498458": "PLM Consultant / Teamcenter Archtitect / Polarion Consultant  / Presales Consultant (all genders) - DI Software Partner Talent Portal",
@@ -960,7 +959,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-change-management-im-it-umfeld-all-genders/": "Werkstudent Change Management im IT Umfeld (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-qualitaets-und-prozessmanagement-all-genders/": "Werkstudent Qualit\u00e4ts- und Prozessmanagement (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-energy-management-machine-connectivity-all-genders/": "Werkstudent Energy Management - Machine Connectivity (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/abschlussarbeit-im-bereich-der-additiven-fertigung-all-genders/": "Abschlussarbeit im Bereich der Additiven Fertigung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-fachkraft-fuer-lagerlogistik-2026-/-2027/": "Sch\u00fclerpraktikum Fachkraft f\u00fcr Lagerlogistik 2026 / 2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/abschlussarbeit-knowledge-graphs-und-ki-basierte-informationssuche-fuer-digital-thread-all-genders/": "Abschlussarbeit Knowledge Graphs und KI-basierte Informationssuche f\u00fcr Digital Thread (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/customs-trade-compliance-specialist-all-genders/": "Customs & Trade Compliance Specialist (all genders)",
@@ -1043,7 +1041,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-baumanagement-all-genders/": "Werkstudent Baumanagement (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-digitale-transformation-all-genders/": "Werkstudent Digitale Transformation (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-projekt-management-technologie-entwicklung-all-genders/": "Praktikum Projekt Management - Technologie & Entwicklung (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-it-system-engineer-active-directory-all-genders/": "Senior IT System Engineer - Active Directory (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/fpga-/-embedded-software-engineer-all-genders-emosys-gmbh/": "FPGA / Embedded Software Engineer (all genders) - eMoSys GmbH",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/power-electronics-engineer-all-genders-emosys-gmbh/": "Power Electronics Engineer (all genders) - eMoSys GmbH"
   },
