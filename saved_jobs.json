@@ -115,7 +115,6 @@
     "https://helsing.ai/jobs/5024730101?gh_jid=5024730101": "Systems Engineer - Interceptors",
     "https://helsing.ai/jobs/4995384101?gh_jid=4995384101": "Systems Engineer - Low Observability Testing",
     "https://helsing.ai/jobs/4972262101?gh_jid=4972262101": "Systems Engineer - Space",
-    "https://helsing.ai/jobs/4813822101?gh_jid=4813822101": "Systems Engineer V&V - Air",
     "https://helsing.ai/jobs/5035676101?gh_jid=5035676101": "Systems Engineer V&V, Software & System Integration (Air Domain)",
     "https://helsing.ai/jobs/4995343101?gh_jid=4995343101": "Systems Engineer - Weapon Integration",
     "https://helsing.ai/jobs/4888975101?gh_jid=4888975101": "Technical Lead Engineer, UAV Development",
@@ -229,8 +228,8 @@
     "https://career.quantum-systems.com/o/electrical-engineer-mfd-8": "Electrical Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/electronics-design-engineer-interceptor-cuas-mfd-1": "Electronics Design Engineer Interceptor C\u2011UAS (m/f/d)",
     "https://career.quantum-systems.com/o/flight-test-field-systems-engineer-cuas-mfd": "Flight Test & Field Systems Engineer C\u2011UAS (m/f/d)",
+    "https://career.quantum-systems.com/o/hardware-electronics-engineer-mfd-droneport": "Hardware Electronics Engineer (m/f/d) - Droneport",
     "https://career.quantum-systems.com/o/industrialization-engineer-mfd-1": "Industrialization Engineer (m/f/d)",
-    "https://career.quantum-systems.com/o/mechanical-development-engineer-drone-technologies-mfd-8": "Mechanical Development Engineer - Drone Technologies (m/f/d)",
     "https://career.quantum-systems.com/o/cloud-security-engineer-mfd": "Cloud Security Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-security-manager-mfd-3": "Corporate Security Manager (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-security-manager-mfd-quantum-frontline-industries": "Corporate Security Manager (m/f/d) - Quantum Frontline Industries",
@@ -242,7 +241,6 @@
     "https://career.quantum-systems.com/o/event-logistics-manager-mfd": "Event Logistics Manager (m/f/d)",
     "https://career.quantum-systems.com/o/senior-crm-hubspot-marketing-automation-expert-mfd": "Senior CRM (HubSpot) & Marketing Automation Expert (m/f/d)",
     "https://career.quantum-systems.com/o/social-creative-mfd-concepts-formats": "Social Creative (m/f/d) \u2013 Concepts & Formats",
-    "https://career.quantum-systems.com/o/hardware-electronics-engineer-mfd-droneport": "Hardware Electronics Engineer (m/f/d) - Droneport",
     "https://career.quantum-systems.com/o/head-of-data-protection-mfd": "Head of Data Protection (m/f/d)",
     "https://career.quantum-systems.com/o/head-of-group-assurance-mfd": "Head of Group Assurance (m/f/d)",
     "https://career.quantum-systems.com/o/head-of-risk-governance-mfd": "Head of Risk Governance (m/f/d)",
@@ -1154,6 +1152,7 @@
     "https://jobs.nvidia.com/careers/job/893391194974-project-technical-delivery-manager-remote-germany?domain=nvidia.com": "Project Technical Delivery Manager Remote Germany"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9120?c=career-ohb": "Recruiter:in / Active Sourcer:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9075?c=career-ohb": "Systems Engineer - Instrument Performance & Calibration (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8216?c=career-ohb": "Subsystems Engineer (m/f/d) \u2013 Radar Technology",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9096?c=career-ohb": "Signal Processing Engineer (m/f/d)",
