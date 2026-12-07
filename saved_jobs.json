@@ -249,22 +249,20 @@
     "https://career.quantum-systems.com/o/senior-real-estate-construction-project-manager-germany-mfd": "(Senior) Real Estate & Construction Project Manager Germany (m/f/d)",
     "https://career.quantum-systems.com/o/kreditorenbuchhaltung-mfd": "Accounts Payable Accountant (m/f/d)",
     "https://career.quantum-systems.com/o/bilanzbuchhalter-mfd": "Bilanzbuchhalter (m/f/d)",
-    "https://career.quantum-systems.com/o/chef-de-partie-mwd-1": "Chef de Partie (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-development-analyst-mfd": "Corporate Development Analyst (m/f/d)",
     "https://career.quantum-systems.com/o/executive-assistant-to-the-co-ceos-mfd": "Executive Assistant to the Co-CEOs (m/f/d)",
+    "https://career.quantum-systems.com/o/group-accountant-mfd-4": "Group Accountant (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-edge-ai-swarming-mfd": "Product Manager - Edge AI & Swarming (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-autonomous-trucking-mfd-1": "Product Manager Autonomous Trucking (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-mission-payload-land-mfd": "Product Manager Mission Payload Land (m/f/d)",
     "https://career.quantum-systems.com/o/project-manager-mfd-quantum-frontline-industries": "Project Manager (m/f/d) Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/senior-agile-transformation-manager-mfd": "Senior Agile Transformation Manager (m/f/d)",
-    "https://career.quantum-systems.com/o/automation-engineer-mfd-4": "Automation Engineer (m/f/d)",
-    "https://career.quantum-systems.com/o/bootsbauer-mfd": "Boat Builder (m/f/d)",
     "https://career.quantum-systems.com/o/department-manager-production-mfd-quantum-frontline-industries": "Department Manager Production (m/f/d) - Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/drone-assembly-technician-mfd-quantum-frontline-industries-1": "Drone Assembly Technician (m/f/d) - Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/techniker-ee-automatisierung-mwd": "Electrical & Electronics Technician \u2013 Automation (m/f/d)",
     "https://career.quantum-systems.com/o/elektroniker-fur-automatisierungstechnik-mwd": "Electrical & Electronics Technician \u2013 Automation (m/f/d)",
     "https://career.quantum-systems.com/o/elektroniker-fur-gerate-und-systeme-mwd": "Electrical & Electronics Technician \u2013 Automation (m/f/d)",
-    "https://career.quantum-systems.com/o/elektriker-mfd": "Electrician (m/f/d)",
+    "https://career.quantum-systems.com/o/head-of-production-factory-mwd": "Head of Production Factory (m/f/d)",
     "https://career.quantum-systems.com/o/bid-proposal-manager-mfd-5": "Bid & Proposal Manager (m/f/d)",
     "https://career.quantum-systems.com/o/capture-market-intelligence-manager-mfd": "Capture & Market Intelligence Manager (m/f/d)",
     "https://career.quantum-systems.com/o/content-knowledge-base-manager-mfd": "Content & Knowledge Base Manager (m/f/d)",
@@ -1051,8 +1049,8 @@
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-AI-Platform-&-Integration-Architect-%28fmd%29-80807/1456172933/": "(Senior) AI Platform & Integration Architect (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-AI-System-&-Agent-Architect-%28fmd%29-80807/1456173333/": "(Senior) AI System & Agent Architect (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-Data-&-Knowledge-Architect-%28fmd%29-80807/1456171233/": "(Senior) Data & Knowledge Architect (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-MLOps-LLMOps-AgentOps-Engineer-%28fmd%29-80807/1456171733/": "(Senior) MLOps / LLMOps / AgentOps Engineer (f/m/d)"
+    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-MLOps-LLMOps-AgentOps-Engineer-%28fmd%29-80807/1456171733/": "(Senior) MLOps / LLMOps / AgentOps Engineer (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-Agentic-AI-Algorithm-Engineer-%28fmd%29-80807/1456171933/": "(Senior) Agentic AI Algorithm Engineer (f/m/d)"
   },
   "NavVis": {
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4987145101": "Business Intelligence Analyst (F/M/D)",
@@ -1072,7 +1070,8 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5007210101": "Staff Software Engineer - Computer Graphics for the Web (WebGL/WebGPU) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4933317101": "Team Lead Embedded Software (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4908211101": "Team Lead / Manager Production  (F/M/D)",
-    "https://job-boards.eu.greenhouse.io/navvis/jobs/4917473101": "Team Lead, System Software/UI - Embedded Linux, ROS, C++ (F/M/D)"
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/4917473101": "Team Lead, System Software/UI - Embedded Linux, ROS, C++ (F/M/D)",
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101": "Working Student \u2013 Legal Operations (F/M/D)"
   },
   "Nvidia": {
     "https://jobs.nvidia.com/careers/job/893396770971-solution-architect-local-government-ai-remote-spain?domain=nvidia.com": "Solution Architect Local Government Ai Remote Spain",
