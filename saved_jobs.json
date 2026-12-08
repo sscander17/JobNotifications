@@ -386,6 +386,7 @@
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4789058101": "Flight Physics & Flight Controls Engineer (m/w/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5040406101": "FP&A Manager (m/w/d)\t ",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4966334101": "Full Stack Engineer \u2013 Frontend Focus (m/f/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4967950101": "Head of Communications & Marketing (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4807744101": "Head of C-UAS Mission Software (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5048147101": "Head of Product (m/w/d)\t\t",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042714101": "IT Administrator / IT Support Specialist (m/f/d)",
@@ -498,6 +499,9 @@
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
+  },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -850,6 +854,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/beteiligungscontroller-segment-performance-management-all-genders/": "Beteiligungscontroller Segment Performance Management  (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-spezialist-exportkontrolle-all-genders/": "Senior Spezialist Exportkontrolle (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstoffpruefer-metallografie-fuer-die-produktions-und-prozesskontrolle-all-genders/": "Werkstoffpr\u00fcfer Metallografie f\u00fcr die Produktions- und Prozesskontrolle (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/masterarbeit-physics-informed-machine-learning/": "Masterarbeit Physics-Informed Machine Learning",
@@ -963,7 +968,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/archive-specialist-all-genders/": "Archive Specialist (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-21062027-25062027/": "Sch\u00fclerpraktikum Industriemechanik 21.06.2027 - 25.06.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-07062027-11062027/": "Sch\u00fclerpraktikum Industriemechanik 07.06.2027 - 11.06.2027",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-31052027-04062027/": "Sch\u00fclerpraktikum Industriemechanik 31.05.2027 - 04.06.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-18052027-21052027/": "Sch\u00fclerpraktikum Industriemechanik 18.05.2027 - 21.05.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-26042027-30042027/": "Sch\u00fclerpraktikum Industriemechanik 26.04.2027 - 30.04.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-19042027-23042027/": "Sch\u00fclerpraktikum Industriemechanik 19.04.2027 - 23.04.2027",
@@ -1146,7 +1150,7 @@
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7900?c=career-ohb": "Technical Product Owner Software - Space & Defence Simulation (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8810?c=career-ohb": "Systems Engineer Quantum Technologies (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8807?c=career-ohb": "Working Student, End User Services (f/m/d)",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7600?c=career-ohb": "Systemingenieur (m/w/d)",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7600?c=career-ohb": "Systems Engineer",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8778?c=career-ohb": "Photonics / Systems Engineer (m/f/d) Quantum Technologies",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8773?c=career-ohb": "Senior Mechanisms, Mechatronics and Robotics Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8772?c=career-ohb": "Mechanisms, Mechatronics and Robotics Engineer (m/f/d)",
