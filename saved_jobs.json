@@ -130,6 +130,7 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5055053101": "Financial Planning & Analysis Manager (m,f,d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4999163101": "Head of Business Development (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4994606101": "Head of Goverment Relations - EU",
+    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5072094101": "Head of Procurement (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4995751101": "Lead After-Sales Commercial & Service Supply (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4995796101": "Lead Customer Hub & Local Service Operations (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4995801101": "Lead Service Engineering - Integrated Product Support & Field Service Engineering (m/f/d)",
@@ -421,8 +422,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-SDR-Prototype-Development-for-CommunicationSurveillance-Systems/1459558633/": "Oberpfaffenhofen Engineer (fmd) SDR Prototype Development for CommunicationSurveillance Systems",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Adaptive-Optics-Technologies-for-Free-Space-Optical-Communication/1424193233/": "Oberpfaffenhofen Engineer (fmx) Adaptive Optics Technologies for Free Space Optical Communication",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master&apos;s-student-%28fmx%29-Development-of-an-articulated-palm-for-a-robotic-hand/1463915833/": "Oberpfaffenhofen Master&apos;s student (fmx) Development of an articulated palm for a robotic hand",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Entwicklung-einer-artikulierten-Handfl%C3%A4che-f%C3%BCr-eine-robotische-Hand/1463915733/": "Oberpfaffenhofen Masterstudentin (wmd) Entwicklung einer artikulierten Handfl\u00e4che f\u00fcr eine robotische Hand",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Informatikerin-%28wmd%29-KI-Methoden-in-der-Software-Qualit%C3%A4tssicherung-f%C3%BCr-die-Raumfahrt/1433339933/": "Oberpfaffenhofen Informatikerin (wmd) KI Methoden in der Software Qualit\u00e4tssicherung f\u00fcr die Raumfahrt",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Technologien-der-adaptiven-Optik-f%C3%BCr-die-optische-Freiraumkommunikation/1424193133/": "Oberpfaffenhofen Ingenieurin (wmd) Technologien der adaptiven Optik f\u00fcr die optische Freiraumkommunikation",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Comparison-of-Bayesian-Estimators-for-random-access-UWB-positioning/1445227833/": "Oberpfaffenhofen Master Thesis Comparison of Bayesian Estimators for random access UWB positioning",
@@ -460,7 +459,9 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ausbildung-zurzum-Elektronikerin-f%C3%BCr-Ger%C3%A4te-und-Systeme-%28wmd%29/1428306833/": "Oberpfaffenhofen Ausbildung zurzum Elektronikerin f\u00fcr Ger\u00e4te und Systeme (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-Antenna-Development-for-Satellite-Navigation-and-Communication/1453634333/": "Oberpfaffenhofen Engineer (fmd) Antenna Development for Satellite Navigation and Communication",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Dynamic-and-reactive-robotic-manipulation/1459263033/": "Oberpfaffenhofen Engineer (fmx) Dynamic and reactive robotic manipulation",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458888533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458888533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Entwicklung-einer-artikulierten-Handfl%C3%A4che-f%C3%BCr-eine-robotische-Hand/1463915733/": "Oberpfaffenhofen Masterstudentin (wmd) Entwicklung einer artikulierten Handfl\u00e4che f\u00fcr eine robotische Hand",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master&apos;s-student-%28fmx%29-Development-of-an-articulated-palm-for-a-robotic-hand/1463915833/": "Oberpfaffenhofen Master&apos;s student (fmx) Development of an articulated palm for a robotic hand"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -849,6 +850,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-spezialist-exportkontrolle-all-genders/": "Senior Spezialist Exportkontrolle (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstoffpruefer-metallografie-fuer-die-produktions-und-prozesskontrolle-all-genders/": "Werkstoffpr\u00fcfer Metallografie f\u00fcr die Produktions- und Prozesskontrolle (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/masterarbeit-physics-informed-machine-learning/": "Masterarbeit Physics-Informed Machine Learning",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/verfahrensfachkraft-pruefaetzen-all-genders/": "Verfahrensfachkraft Pr\u00fcf\u00e4tzen  (all genders)",
@@ -857,7 +859,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkfeuerwehrkraft-all-genders/": "Werkfeuerwehrkraft (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/instandhalter-mechanik-fokus-chemische-verfahrenstechnik-all-genders/": "Instandhalter Mechanik Fokus chemische Verfahrenstechnik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/projektmanager-digitale-transformation-enablement-all-genders/": "Projektmanager Digitale Transformation & Enablement (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/it-solution-architect-project-coordinator-all-genders/": "IT Solution Architect & Project Coordinator (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-projektmanagement-in-der-strukturmechanik-all-genders/": "Werkstudent Projektmanagement in der Strukturmechanik (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikant-logistikmanagement-und-planung-all-genders/": "Praktikant Logistikmanagement und -planung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-fuehrungskraefteentwicklung-all-genders/": "Werkstudent F\u00fchrungskr\u00e4fteentwicklung (all genders)",
@@ -923,7 +924,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-technischer-standortbetrieb-all-genders/": "Werkstudent Technischer Standortbetrieb (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/zerspanungsfachkraft-bohren-schleifen-erodieren-all-genders/": "Zerspanungsfachkraft Bohren, Schleifen, Erodieren (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/process-designer-record-to-report-management-accounting-all-genders/": "Process Designer Record-to-Report - Management Accounting (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-spezialist-exportkontrolle-all-genders/": "Senior Spezialist Exportkontrolle (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-software-testing-all-genders/": "Werkstudent Software Testing (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-change-management-im-it-umfeld-all-genders/": "Werkstudent Change Management im IT Umfeld (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-qualitaets-und-prozessmanagement-all-genders/": "Werkstudent Qualit\u00e4ts- und Prozessmanagement (all genders)",
@@ -1038,7 +1038,6 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4714167101": "Senior Security Engineer (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4809045101": "Senior Software Engineer, 3D Perception (C++ and Python) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4835172101": "Senior Software Engineer Android (Kotlin) (F/M/D)",
-    "https://job-boards.eu.greenhouse.io/navvis/jobs/4997683101": "Senior Visual and Motion Designer (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4840884101": "Software Engineer SLAM (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5007210101": "Staff Software Engineer - Computer Graphics for the Web (WebGL/WebGPU) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4933317101": "Team Lead Embedded Software (F/M/D)",
