@@ -13,8 +13,7 @@
     "https://helsing.ai/jobs/4972108101?gh_jid=4972108101": "Deployed Hardware Engineer ",
     "https://helsing.ai/jobs/5035173101?gh_jid=5035173101": "Early Careers - Aerospace and Aeronautical Engineering ",
     "https://helsing.ai/jobs/5035194101?gh_jid=5035194101": " Early Careers - Electronics and RF Engineering",
-    "https://helsing.ai/jobs/4972029101?gh_jid=4972029101": "Electrical & Electronics Engineer ",
-    "https://helsing.ai/jobs/4660594101?gh_jid=4660594101": "Electronics Engineer",
+    "https://helsing.ai/jobs/4972029101?gh_jid=4972029101": "Electronics Engineer ",
     "https://helsing.ai/jobs/5039795101?gh_jid=5039795101": "Electro-Optical Expert - Space",
     "https://helsing.ai/jobs/4791366101?gh_jid=4791366101": "Executive Assistant ",
     "https://helsing.ai/jobs/5015993101?gh_jid=5015993101": "Export Control Manager",
@@ -89,8 +88,8 @@
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
     "https://helsing.ai/jobs/5037050101?gh_jid=5037050101": "Simulation Architect \u2013 Defence & Combat Systems ",
-    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -141,6 +140,7 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5059247101": "Senior Production Planner (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4826680101": "Senior Safety Engineer (m/f/d) Reliability & Technical Solution",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4999821101": "Senior Safety Engineer (m/f/d) Safety Engineering",
+    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5006373101": "Senior / Staff Electrical Test Engineer (m/f/d), E/E Development",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5018936101": "Senior / Staff Software Release Engineer (m/f/d) Robotics Software",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4981422101": "Senior/Staff Software Technical Support Engineer (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5036681101": "Senior Systems Engineer (m/f/d) Reliability & Technical Solution",
@@ -151,7 +151,6 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4975306101": "Staff Firmware Engineer (m/f/d), Platform R&D",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4999879101": "Staff Safety Engineer (m/f/d) Safety Engineering",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4877805101": "Staff Site Reliability Engineer (m/f/d)",
-    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5006373101": "Staff V&V Engineer (m/f/d), E/E Development",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5024800101": "Technical Program Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4967694101": "Tender Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5047129101": "Trade Compliance Specialist (m/f/d)"
@@ -436,7 +435,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Projektleitung-Hoch-und-Tiefbau-%28wmd%29-Region-S%C3%BCd/1460670833/": "Oberpfaffenhofen Projektleitung Hoch und Tiefbau (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Doktorand-%28wmd%29-Geo-Umweltwissenschaft/1456506433/": "Oberpfaffenhofen Doktorand (wmd) Geo Umweltwissenschaft",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Entwicklung-einer-artikulierten-Handfl%C3%A4che-f%C3%BCr-eine-robotische-Hand/1463915733/": "Oberpfaffenhofen Masterstudentin (wmd) Entwicklung einer artikulierten Handfl\u00e4che f\u00fcr eine robotische Hand",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-%28Geo-%29Informatikerin-%28wmd%29-Softwareentwicklung-EO-Datenmanagement/1463378033/": "Oberpfaffenhofen (Geo )Informatikerin (wmd) Softwareentwicklung EO Datenmanagement",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master&apos;s-student-%28fmx%29-Development-of-an-articulated-palm-for-a-robotic-hand/1463915833/": "Oberpfaffenhofen Master&apos;s student (fmx) Development of an articulated palm for a robotic hand",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Assistenz-%28wmd%29-Leitung-des-Sekretariats-Organisation-von-Kampagnen/1462413133/": "Oberpfaffenhofen Assistenz (wmd) Leitung des Sekretariats Organisation von Kampagnen",
@@ -465,7 +463,9 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Neuro-symbolische-KI-f%C3%BCr-resiliente-On-Board-Entscheidungen/1435629933/": "Oberpfaffenhofen Masterarbeit (wmd) Neuro symbolische KI f\u00fcr resiliente On Board Entscheidungen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Topic-Owner-%28wmd%29-Satellitenkommunikation-6G-NTN/1449902433/": "Oberpfaffenhofen Topic Owner (wmd) Satellitenkommunikation 6G NTN",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-in-Adaptiver-3GPP-NB-IoT-Zugang/1449786433/": "Oberpfaffenhofen Masterstudentin (wmd) in Adaptiver 3GPP NB IoT Zugang",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Adaptive-3GPP-Narrowband-Internet-of-Things-%28NB-IoT%29-Access-and-Transmission-%28mfd%29/1449786533/": "Oberpfaffenhofen Master Thesis Adaptive 3GPP Narrowband Internet of Things (NB IoT) Access and Transmission (mfd)"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Adaptive-3GPP-Narrowband-Internet-of-Things-%28NB-IoT%29-Access-and-Transmission-%28mfd%29/1449786533/": "Oberpfaffenhofen Master Thesis Adaptive 3GPP Narrowband Internet of Things (NB IoT) Access and Transmission (mfd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Regelungstechnikerin-Versorgungstechnik-%28wmd%29-Region-S%C3%BCd/1464663533/": "Oberpfaffenhofen Regelungstechnikerin Versorgungstechnik (wmd) Region S\u00fcd",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-%28Geo-%29Informatikerin-%28wmd%29-Softwareentwicklung-EO-Datenmanagement/1463378033/": "Oberpfaffenhofen (Geo )Informatikerin (wmd) Softwareentwicklung EO Datenmanagement"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -475,6 +475,7 @@
     "https://hive-robotics.jobs.personio.com/job/2599098": "Teamassistenz (m/w/d) - Teilzeit, M\u00fcnchen"
   },
   "Texas Instruments": {
+    "https://careers.ti.com/en/sites/CX/job/25017343/": "Industrial Engineer m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020473/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020544/": "Data Center Power Module Technologist m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020603/": "Validation Engineer - Early Career m/f/d",
@@ -498,8 +499,10 @@
     "https://careers.ti.com/en/sites/CX/job/25018495/": "Validation / Characterization Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018470/": "Analog Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
-    "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
+    "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d"
+  },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -1121,6 +1124,7 @@
     "https://jobs.nvidia.com/careers/job/893399170283-pr-specialist-emea-remote-uk?domain=nvidia.com": "Pr Specialist Emea Remote Uk"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9156?c=career-ohb": "Konfigurationsmanager:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9137?c=career-ohb": "Systems Engineer (m/w/d) Radiation Effects",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9049?c=career-ohb": "EMC Analysis & Test Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9120?c=career-ohb": "Recruiter:in / Active Sourcer:in (m/w/d)",
@@ -1176,7 +1180,6 @@
     "https://jobs.ashbyhq.com/munich-electrification/e94ef6e0-6c2d-4901-a931-32b772b1bc62": "Product Manager (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/bcc4cef8-4e5f-4613-a355-d2b0f30e3bf4": "Putzhilfe/Reinigungskraft (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/f0fbe407-4ebf-4eb5-a6e2-c34781460ff4": "Senior Business Development Manager (f/m/d)",
-    "https://jobs.ashbyhq.com/munich-electrification/582e0573-0aac-4fb2-8b4c-ed10e8a11b0a": "Senior Sales Manager (f/m/d)",
-    "https://jobs.ashbyhq.com/munich-electrification/f4d4c43d-d727-48c9-a5e6-ae95e6b16266": "Working Student - Microfactory (f/m/d)"
+    "https://jobs.ashbyhq.com/munich-electrification/582e0573-0aac-4fb2-8b4c-ed10e8a11b0a": "Senior Sales Manager (f/m/d)"
   }
 }
