@@ -88,8 +88,8 @@
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
     "https://helsing.ai/jobs/5037050101?gh_jid=5037050101": "Simulation Architect \u2013 Defence & Combat Systems ",
-    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -1035,6 +1035,7 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4723895101": "Senior Cloud Software Engineer  (Python & AWS) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4932274101": "Senior Full Stack Software Engineer - Angular/Typescript/Python + Robotics Backend (F/M/D) ",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4792456101": "Senior Full-Stack Software Engineer (F/M/D) ",
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/5046994101": "(Senior) Legal Counsel - Commercial, Privacy and Operations (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4943654101": "Senior Linux Platform Engineer (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4714167101": "Senior Security Engineer (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4809045101": "Senior Software Engineer, 3D Perception (C++ and Python) (F/M/D)",
@@ -1120,6 +1121,7 @@
     "https://jobs.nvidia.com/careers/job/893399170283-pr-specialist-emea-remote-uk?domain=nvidia.com": "Pr Specialist Emea Remote Uk"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9157?c=career-ohb": "Informations- und Konfigurationsmanager:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9156?c=career-ohb": "Konfigurationsmanager:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9137?c=career-ohb": "Systems Engineer (m/f/d) Radiation Effects",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9049?c=career-ohb": "EMC Analysis & Test Engineer (m/f/d)",
