@@ -88,8 +88,8 @@
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
     "https://helsing.ai/jobs/5037050101?gh_jid=5037050101": "Simulation Architect \u2013 Defence & Combat Systems ",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -108,7 +108,6 @@
     "https://helsing.ai/jobs/4902679101?gh_jid=4902679101": "Systems Engineer (Avionics)",
     "https://helsing.ai/jobs/5027521101?gh_jid=5027521101": "Systems Engineer \u2013 C2 & Fire Control, Air Defence (Contra)",
     "https://helsing.ai/jobs/4865559101?gh_jid=4865559101": "Systems Engineer - Electromagnetic Interference (EMI)",
-    "https://helsing.ai/jobs/5024730101?gh_jid=5024730101": "Systems Engineer - Interceptors",
     "https://helsing.ai/jobs/4995384101?gh_jid=4995384101": "Systems Engineer - Low Observability Testing",
     "https://helsing.ai/jobs/4972262101?gh_jid=4972262101": "Systems Engineer - Space",
     "https://helsing.ai/jobs/4813822101?gh_jid=4813822101": "Systems Engineer V&V - Air",
@@ -500,9 +499,6 @@
     "https://careers.ti.com/en/sites/CX/job/25018470/": "Analog Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d"
-  },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Sales-Account-Manager-Manager---Robotics-and-Physical-AI--EMEA---m-f-d-_JR0288477-1": "Sales Account Manager \u2014 Robotics and Physical AI (EMEA) (m/f/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -1125,7 +1121,7 @@
   },
   "OHB System AG": {
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9156?c=career-ohb": "Konfigurationsmanager:in (m/w/d)",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9137?c=career-ohb": "Systems Engineer (m/w/d) Radiation Effects",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9137?c=career-ohb": "Systems Engineer (m/f/d) Radiation Effects",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9049?c=career-ohb": "EMC Analysis & Test Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9120?c=career-ohb": "Recruiter:in / Active Sourcer:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8952?c=career-ohb": "Systems Engineering Manager (m/f/d)",
