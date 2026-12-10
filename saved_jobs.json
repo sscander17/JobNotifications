@@ -391,7 +391,6 @@
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042714101": "IT Administrator / IT Support Specialist (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5072646101": "Quality & Compliance Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5072654101": "Quality Manager (with Compliance Scope) (m/f/d)",
-    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4999743101": "Sensor Fusion Engineer \u2013 Multi-Sensor Integration (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042679101": "Working Student Finance (m/w/d)\t "
   },
   "Siemens": {
@@ -421,9 +420,7 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Comparison-of-Bayesian-Estimators-for-random-access-UWB-positioning/1445227833/": "Oberpfaffenhofen Master Thesis Comparison of Bayesian Estimators for random access UWB positioning",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Technikerin-%28wmd%29-f%C3%BCr-Robotersysteme-in-der-Raumfahrt-und-Industrie/1456687233/": "Oberpfaffenhofen Technikerin (wmd) f\u00fcr Robotersysteme in der Raumfahrt und Industrie",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Entwicklung-einer-artikulierten-Handfl%C3%A4che-f%C3%BCr-eine-robotische-Hand/1463915733/": "Oberpfaffenhofen Masterstudentin (wmd) Entwicklung einer artikulierten Handfl\u00e4che f\u00fcr eine robotische Hand",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Software-development-of-secure-IP-based-protocols-for-satellite-communications/1407538233/": "Oberpfaffenhofen Engineer (fmx) Software development of secure IP based protocols for satellite communications",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Konstruktion-und-Validierung-eines-Roboterfingers/1418200533/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Konstruktion und Validierung eines Roboterfingers",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Technologien-der-adaptiven-Optik-f%C3%BCr-die-optische-Freiraumkommunikation/1424193133/": "Oberpfaffenhofen Ingenieurin (wmd) Technologien der adaptiven Optik f\u00fcr die optische Freiraumkommunikation",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-PhysikLuft-und-Raumfahrttechnik/1407550033/": "Oberpfaffenhofen Masterstudentin (wmd) PhysikLuft und Raumfahrttechnik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master&apos;s-student-%28fmx%29-Development-of-an-articulated-palm-for-a-robotic-hand/1463915833/": "Oberpfaffenhofen Master&apos;s student (fmx) Development of an articulated palm for a robotic hand",
@@ -470,7 +467,10 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Regelungstechnikerin-Versorgungstechnik-%28wmd%29-Region-S%C3%BCd/1464663533/": "Oberpfaffenhofen Regelungstechnikerin Versorgungstechnik (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Konstruktion-und-mechanische-Integration-einer-taktilen-Roboterhaut/1464915233/": "Oberpfaffenhofen Masterstudentin (wmd) Konstruktion und mechanische Integration einer taktilen Roboterhaut",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master%C2%B4s-student-%28fmx%29-Design-and-mechanical-integration-of-a-tactile-robotic-skin/1464915333/": "Oberpfaffenhofen Master\u00b4s student (fmx) Design and mechanical integration of a tactile robotic skin",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Werkstudentin-%28wmd%29-Natur-oder-Geowissenschaften/1453745233/": "Oberpfaffenhofen Werkstudentin (wmd) Natur oder Geowissenschaften"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Werkstudentin-%28wmd%29-Natur-oder-Geowissenschaften/1453745233/": "Oberpfaffenhofen Werkstudentin (wmd) Natur oder Geowissenschaften",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Konstruktion-und-Validierung-eines-Roboterfingers/1418200533/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Konstruktion und Validierung eines Roboterfingers",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Einrichtungscontrollerin-%28wmd%29/1465004833/": "Oberpfaffenhofen Einrichtungscontrollerin (wmd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
