@@ -450,12 +450,10 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-in-Adaptiver-3GPP-NB-IoT-Zugang/1449786433/": "Oberpfaffenhofen Masterstudentin (wmd) in Adaptiver 3GPP NB IoT Zugang",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-%28Geo-%29Informatikerin-%28wmd%29-Softwareentwicklung-EO-Datenmanagement/1463378033/": "Oberpfaffenhofen (Geo )Informatikerin (wmd) Softwareentwicklung EO Datenmanagement",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Adaptive-3GPP-Narrowband-Internet-of-Things-%28NB-IoT%29-Access-and-Transmission-%28mfd%29/1449786533/": "Oberpfaffenhofen Master Thesis Adaptive 3GPP Narrowband Internet of Things (NB IoT) Access and Transmission (mfd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Regelungstechnikerin-Versorgungstechnik-%28wmd%29-Region-S%C3%BCd/1464663533/": "Oberpfaffenhofen Regelungstechnikerin Versorgungstechnik (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Elektrotechnik-oder-Physik/1452945933/": "Oberpfaffenhofen Masterarbeit (wmd) Elektrotechnik oder Physik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Missions-Engineering/1435220533/": "Oberpfaffenhofen Masterarbeit (wmd) Missions Engineering",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Hausmeisterin-%28wmd%29-Region-S%C3%BCd/1460292233/": "Oberpfaffenhofen Hausmeisterin (wmd) Region S\u00fcd",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-%28wmd%29-der-Natur-oder-Geowissenschaften-%28wmd%29/1453745233/": "Oberpfaffenhofen Studierende (wmd) der Natur oder Geowissenschaften (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Dynamic-and-reactive-robotic-manipulation/1459263033/": "Oberpfaffenhofen Engineer (fmx) Dynamic and reactive robotic manipulation",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-BachelorMasterarbeit-Konzeptstudie-f%C3%BCr-neuartige-Optische-Bodenstationen-%28wmd%29/1460398733/": "Oberpfaffenhofen BachelorMasterarbeit Konzeptstudie f\u00fcr neuartige Optische Bodenstationen (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Semantic-aware-PHY-Layer-Techniques-for-Cooperative-Drone-Swarm-Communication-%28fmx%29/1419818333/": "Oberpfaffenhofen Master Thesis Semantic aware PHY Layer Techniques for Cooperative Drone Swarm Communication (fmx)",
@@ -465,7 +463,9 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Informatikerin-%28wmd%29-KI-Methoden-in-der-Software-Qualit%C3%A4tssicherung-f%C3%BCr-die-Raumfahrt/1433339933/": "Oberpfaffenhofen Informatikerin (wmd) KI Methoden in der Software Qualit\u00e4tssicherung f\u00fcr die Raumfahrt",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458268533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-SDR-Prototypen-Entwicklung-f%C3%BCr-Funk-und-%C3%9Cberwachungssysteme/1459558533/": "Oberpfaffenhofen Ingenieurin (wmd) SDR Prototypen Entwicklung f\u00fcr Funk und \u00dcberwachungssysteme",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Doktorand-%28wmd%29-Geo-Umweltwissenschaft/1456506433/": "Oberpfaffenhofen Doktorand (wmd) Geo Umweltwissenschaft"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Doktorand-%28wmd%29-Geo-Umweltwissenschaft/1456506433/": "Oberpfaffenhofen Doktorand (wmd) Geo Umweltwissenschaft",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Regelungstechnikerin-Versorgungstechnik-%28wmd%29-Region-S%C3%BCd/1464663533/": "Oberpfaffenhofen Regelungstechnikerin Versorgungstechnik (wmd) Region S\u00fcd",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-der-Natur-oder-Geowissenschaften-%28wmd%29/1453745233/": "Oberpfaffenhofen Studierende der Natur oder Geowissenschaften (wmd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -1131,7 +1131,6 @@
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9075?c=career-ohb": "Systems Engineer - Instrument Performance & Calibration (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8216?c=career-ohb": "Subsystems Engineer (m/f/d) \u2013 Radar Technology",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9096?c=career-ohb": "Signal Processing Engineer (m/f/d)",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9078?c=career-ohb": "Praktikant:in Mechanism & Robotics \u2013 Exploration Mechanisms (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9081?c=career-ohb": "Proposal Coordinator (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9006?c=career-ohb": "Senior Engineer Power and Analog Electronics (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8941?c=career-ohb": "Systems Engineer - Image Simulation & Processing (f/m/d)",
