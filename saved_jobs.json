@@ -88,8 +88,8 @@
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
     "https://helsing.ai/jobs/5037050101?gh_jid=5037050101": "Simulation Architect \u2013 Defence & Combat Systems ",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -105,9 +105,9 @@
     "https://helsing.ai/jobs/5027572101?gh_jid=5027572101": "Systems Architect - Safe Autonomy, Air Defence",
     "https://helsing.ai/jobs/4995351101?gh_jid=4995351101": "Systems Engineer - Armament Control System",
     "https://helsing.ai/jobs/4995372101?gh_jid=4995372101": "Systems Engineer - Armament Control System Testing",
-    "https://helsing.ai/jobs/4902679101?gh_jid=4902679101": "Systems Engineer (Avionics)",
     "https://helsing.ai/jobs/5027521101?gh_jid=5027521101": "Systems Engineer \u2013 C2 & Fire Control, Air Defence (Contra)",
     "https://helsing.ai/jobs/4865559101?gh_jid=4865559101": "Systems Engineer - Electromagnetic Interference (EMI)",
+    "https://helsing.ai/jobs/4902679101?gh_jid=4902679101": "Systems Engineer (EW)",
     "https://helsing.ai/jobs/4995384101?gh_jid=4995384101": "Systems Engineer - Low Observability Testing",
     "https://helsing.ai/jobs/4972262101?gh_jid=4972262101": "Systems Engineer - Space",
     "https://helsing.ai/jobs/4813822101?gh_jid=4813822101": "Systems Engineer V&V - Air",
@@ -397,7 +397,6 @@
   "Siemens": {
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532065": "Werkstudent (m/w/d) Prozessoptimierung & Datenanalyse",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531415": "Software Engineer",
-    "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531537": "Werkstudent (w/m/d) Engineering - System Integration (Lokomotiven und Steuerwagen)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/530087": "Research Scientist \u2013 Large Language Models & Reasoning (f/m/d)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529803": "Projektleiter/Bauingenieur (w/m/d) im Stahlbau",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/527266": "Agentic AI Architect \"Product\" (f/m/d)",
@@ -464,14 +463,14 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458268533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-SDR-Prototypen-Entwicklung-f%C3%BCr-Funk-und-%C3%9Cberwachungssysteme/1459558533/": "Oberpfaffenhofen Ingenieurin (wmd) SDR Prototypen Entwicklung f\u00fcr Funk und \u00dcberwachungssysteme",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Doktorand-%28wmd%29-Geo-Umweltwissenschaft/1456506433/": "Oberpfaffenhofen Doktorand (wmd) Geo Umweltwissenschaft",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Satelliten-basierte-Datacenters-und-Edge-Computing/1464947333/": "Oberpfaffenhofen Masterstudentin (wmd) Satelliten basierte Datacenters und Edge Computing",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-student-%28fmd%29-Space-Datacenters-and-Edge-Computing/1464947433/": "Oberpfaffenhofen Master Thesis student (fmd) Space Datacenters and Edge Computing",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Student-%28fmx%29-Localizing-Trains-with-the-Future-Railway-Mobile-Communication-System/1464945133/": "Oberpfaffenhofen Master Thesis Student (fmx) Localizing Trains with the Future Railway Mobile Communication System",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterrandin-%28wmd%29-Ortung-von-Z%C3%BCgen-mit-dem-zuk%C3%BCnftigen-mobilen-Kommunikationssystem/1464945033/": "Oberpfaffenhofen Masterrandin (wmd) Ortung von Z\u00fcgen mit dem zuk\u00fcnftigen mobilen Kommunikationssystem",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Regelungstechnikerin-Versorgungstechnik-%28wmd%29-Region-S%C3%BCd/1464663533/": "Oberpfaffenhofen Regelungstechnikerin Versorgungstechnik (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Konstruktion-und-mechanische-Integration-einer-taktilen-Roboterhaut/1464915233/": "Oberpfaffenhofen Masterstudentin (wmd) Konstruktion und mechanische Integration einer taktilen Roboterhaut",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master%C2%B4s-student-%28fmx%29-Design-and-mechanical-integration-of-a-tactile-robotic-skin/1464915333/": "Oberpfaffenhofen Master\u00b4s student (fmx) Design and mechanical integration of a tactile robotic skin",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Werkstudentin-%28wmd%29-Natur-oder-Geowissenschaften/1453745233/": "Oberpfaffenhofen Werkstudentin (wmd) Natur oder Geowissenschaften",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Student-%28fmx%29-Localizing-Trains-with-the-Future-Railway-Mobile-Communication-System/1464945133/": "Oberpfaffenhofen Master Thesis Student (fmx) Localizing Trains with the Future Railway Mobile Communication System",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterrandin-%28wmd%29-Ortung-von-Z%C3%BCgen-mit-dem-zuk%C3%BCnftigen-mobilen-Kommunikationssystem/1464945033/": "Oberpfaffenhofen Masterrandin (wmd) Ortung von Z\u00fcgen mit dem zuk\u00fcnftigen mobilen Kommunikationssystem",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Satelliten-basierte-Datacenters-und-Edge-Computing/1464947333/": "Oberpfaffenhofen Masterstudentin (wmd) Satelliten basierte Datacenters und Edge Computing",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-student-%28fmd%29-Space-Datacenters-and-Edge-Computing/1464947433/": "Oberpfaffenhofen Master Thesis student (fmd) Space Datacenters and Edge Computing"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Werkstudentin-%28wmd%29-Natur-oder-Geowissenschaften/1453745233/": "Oberpfaffenhofen Werkstudentin (wmd) Natur oder Geowissenschaften"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -858,6 +857,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/it-solution-architect-project-coordinator-all-genders/": "IT Solution Architect & Project Coordinator (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/transformation-manager-it-change-communication-all-genders/": "Transformation Manager IT - Change & Communication (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/beteiligungscontroller-segment-performance-management-all-genders/": "Beteiligungscontroller Segment Performance Management  (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/senior-spezialist-exportkontrolle-all-genders/": "Senior Spezialist Exportkontrolle (all genders)",
