@@ -19,6 +19,7 @@
     "https://helsing.ai/jobs/5015993101?gh_jid=5015993101": "Export Control Manager",
     "https://helsing.ai/jobs/5072311101?gh_jid=5072311101": "Finance Business Partner - People & Workforce Planning",
     "https://helsing.ai/jobs/4871604101?gh_jid=4871604101": "Finance Data Engineer",
+    "https://helsing.ai/jobs/5076170101?gh_jid=5076170101": "Finance Working Student",
     "https://helsing.ai/jobs/4975282101?gh_jid=4975282101": "Finanzbuchhalterin (m/w/d)",
     "https://helsing.ai/jobs/5057072101?gh_jid=5057072101": "Flight Control Software Engineer",
     "https://helsing.ai/jobs/4743310101?gh_jid=4743310101": "Flight Control Systems Engineer",
@@ -84,8 +85,8 @@
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -143,6 +144,7 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4828818101": "Senior Systems Engineer (m/f/d) Systems Engineering",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5030351101": "Senior Trade Compliance Expert, Export  Control (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4975246101": "Staff Embedded Software Engineer (m/f/d), Safety & Security Platform ",
+    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4875205101": "Staff Engineer, Robotics Perception (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4875188101": "Staff Engineer, Sensor Fusion & Localization (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4975306101": "Staff Firmware Engineer (m/f/d), Platform R&D",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4999879101": "Staff Safety Engineer (m/f/d) Safety Engineering",
@@ -497,6 +499,10 @@
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
+  },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -1122,8 +1128,10 @@
     "https://jobs.nvidia.com/careers/job/893392468628-sales-senior-account-manager-state-and-local-government-dach-remote-germany?domain=nvidia.com": "Sales Senior Account Manager State And Local Government Dach Remote Germany"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9097?c=career-ohb": "Project Manager (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9157?c=career-ohb": "Informations- und Konfigurationsmanager:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9156?c=career-ohb": "Konfigurationsmanager:in (m/w/d)",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8641?c=career-ohb": "AIT Ingenieur:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9137?c=career-ohb": "Systems Engineer (m/f/d) Radiation Effects",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9049?c=career-ohb": "EMC Analysis & Test Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9120?c=career-ohb": "Recruiter:in / Active Sourcer:in (m/w/d)",
@@ -1175,6 +1183,7 @@
   },
   "Munich Electrification": {
     "https://jobs.ashbyhq.com/munich-electrification/8bf45b4f-ecd1-4143-8ea8-7d5afc9ae8f4": "Functional Safety & Cybersecurity Manager (f/m/d)",
+    "https://jobs.ashbyhq.com/munich-electrification/b7566602-d971-45c8-ba1d-230c14426a54": "HR Generalist & People Ops Automation Specialist (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/1f17fad1-7d8e-4355-9bc3-9aedd7e283c4": "IT Cloud Administrator (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/5b6595f3-389f-401e-b308-c8f6ae49ddb6": "Principal Software Engineer (C/C++) (f/m/d)",
     "https://jobs.ashbyhq.com/munich-electrification/e94ef6e0-6c2d-4901-a931-32b772b1bc62": "Product Manager (f/m/d)",
