@@ -171,8 +171,8 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-seeker-systems-engineer-eoir-radar-fmd": "Senior Seeker Systems Engineer (EO/IR & Radar) (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/capture-manager-mfd": "Capture Manager (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/growth-manager-baltics-mfd": "Growth Manager - BALTICS (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/senior-sensor-systems-architect-ground-based-detection-fmd": "Senior Sensor Systems Architect \u2013 Ground-Based Detection (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-propulsion-performance-engineer-mfd": "Senior Propulsion & Performance Engineer (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/senior-sensor-systems-architect-ground-based-detection-fmd": "Senior Sensor Systems Architect \u2013 Ground-Based Detection (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/aircraft-designer-mfd": "Aircraft Designer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/uav-systems-engineer-propulsion-actuation-mfd": "UAV Systems Engineer - Propulsion & Actuation (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/hr-business-partner-mfd": "HR Business Partner (m/f/d)",
@@ -190,6 +190,7 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/software-engineering-project-manager-mfd": "Software Engineering Project Manager (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-avionics-engineer-mfd": "Senior Avionics Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-computer-vision-engineer-mfd": "Senior Computer Vision Engineer (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/accountant-german-speaker-mwd": "Accountant (German Speaker) - (m/w/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/join-our-talent-pool": "Join Our Talent Pool",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-procurement-specialist-mfd": "Senior Procurement Specialist (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-gnc-engineer-mfd": "Senior GNC Engineer (m/f/d)",
@@ -458,10 +459,10 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Software-Entw_-von-sicheren-IP-basierten-Protokollen-f%C3%BCr-Satellitenkomm_/1407538133/": "Oberpfaffenhofen Ingenieurin (wmd) Software Entw_ von sicheren IP basierten Protokollen f\u00fcr Satellitenkomm_",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Unity-Developer-%28wmd%29/1429045433/": "Oberpfaffenhofen Unity Developer (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Technikerin-%28wmd%29-f%C3%BCr-Robotersysteme-in-der-Raumfahrt-und-Industrie/1456687233/": "Oberpfaffenhofen Technikerin (wmd) f\u00fcr Robotersysteme in der Raumfahrt und Industrie",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Einrichtungscontrollerin-%28wmd%29/1465004833/": "Oberpfaffenhofen Einrichtungscontrollerin (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Assistenz-%28wmd%29-Leitung-des-Sekretariats-Organisation-von-Kampagnen/1462413133/": "Oberpfaffenhofen Assistenz (wmd) Leitung des Sekretariats Organisation von Kampagnen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Konstruktion-und-Validierung-eines-Roboterfingers/1418200533/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Konstruktion und Validierung eines Roboterfingers",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Einrichtungscontrollerin-%28wmd%29/1465004833/": "Oberpfaffenhofen Einrichtungscontrollerin (wmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Assistenz-%28wmd%29-Leitung-des-Sekretariats-Organisation-von-Kampagnen/1462413133/": "Oberpfaffenhofen Assistenz (wmd) Leitung des Sekretariats Organisation von Kampagnen"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -1045,7 +1046,8 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4908211101": "Team Lead / Manager Production  (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4917473101": "Team Lead, System Software/UI - Embedded Linux, ROS, C++ (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5001671101": "Working Student - Electrical Engineering (F/M/D)",
-    "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101": "Working Student \u2013 Legal Operations (F/M/D)"
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101": "Working Student \u2013 Legal Operations (F/M/D)",
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/5058255101": "Working Student Sales Enablement"
   },
   "Nvidia": {
     "https://jobs.nvidia.com/careers/job/893396315568-enterprise-sales-account-manager-%E2%80%93-hcls-dach-remote-switzerland?domain=nvidia.com": "Enterprise Sales Account Manager \u2013 Hcls Dach Remote Switzerland",
