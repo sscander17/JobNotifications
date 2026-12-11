@@ -163,14 +163,15 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/manufacturing-engineer-mfd": "Manufacturing Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/production-planner-mfd": "Production Planner (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/aftermarket-services-specialist-mro-lifecycle-support-mfd": "Aftermarket Services Specialist (MRO & Lifecycle Support) (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/internship-business-development-capture-management-mfd": "Internship Business Development & Capture Management (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/cyber-security-engineer-mfd": "Cyber Security Engineer (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/internship-business-development-capture-management-mfd": "Internship Business Development & Capture Management (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/business-apps-automation-lead-mfd": "Business apps & Automation Lead (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-software-engineer-hardware-in-the-loop-systems-mfd": "Senior Software Engineer, Hardware-in-the-Loop Systems (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/infrastructure-cloud-lead-mfd": "Infrastructure & Cloud Lead (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-seeker-systems-engineer-eoir-radar-fmd": "Senior Seeker Systems Engineer (EO/IR & Radar) (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/capture-manager-mfd": "Capture Manager (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/growth-manager-baltics-mfd": "Growth Manager - BALTICS (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/senior-sensor-systems-architect-ground-based-detection-fmd": "Senior Sensor Systems Architect \u2013 Ground-Based Detection (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-propulsion-performance-engineer-mfd": "Senior Propulsion & Performance Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/aircraft-designer-mfd": "Aircraft Designer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/uav-systems-engineer-propulsion-actuation-mfd": "UAV Systems Engineer - Propulsion & Actuation (m/f/d)",
@@ -194,9 +195,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-gnc-engineer-mfd": "Senior GNC Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-technician-mfd": "Drone Technician (m/f/d)"
   },
-  "Samsung": {
-    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Marketing---Account-Manager---Display_R122201": "Marketing & Account Manager - Display"
-  },
   "Quantum-Systems": {
     "https://career.quantum-systems.com/o/c-uas-training-demo-expert-mfd": "C-UAS Training & Demo Expert (m/f/d)",
     "https://career.quantum-systems.com/o/customer-solution-manager-mfd-5": "Customer Solution Manager (m/f/d)",
@@ -216,7 +214,6 @@
     "https://career.quantum-systems.com/o/security-architect-mfd": "Security Architect (m/f/d)",
     "https://career.quantum-systems.com/o/soc-lead-mfd": "SOC Lead (m/f/d)",
     "https://career.quantum-systems.com/o/digital-marketing-manager-mfd": "Digital Marketing Manager (m/f/d)",
-    "https://career.quantum-systems.com/o/event-logistics-manager-mfd": "Event Logistics Manager (m/f/d)",
     "https://career.quantum-systems.com/o/senior-crm-hubspot-marketing-automation-expert-mfd": "Senior CRM (HubSpot) & Marketing Automation Expert (m/f/d)",
     "https://career.quantum-systems.com/o/social-creative-mfd-concepts-formats": "Social Creative (m/f/d) \u2013 Concepts & Formats",
     "https://career.quantum-systems.com/o/head-of-data-protection-mfd": "Head of Data Protection (m/f/d)",
@@ -851,6 +848,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-21062027-25062027/": "Sch\u00fclerpraktikum Industriemechanik 21.06.2027 - 25.06.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/strategieberater-business-development-ma-all-genders/": "Strategieberater Business Development & M&A (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-31052027-04062027/": "Sch\u00fclerpraktikum Industriemechanik 31.05.2027 - 04.06.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/it-solution-architect-project-coordinator-all-genders/": "IT Solution Architect & Project Coordinator (all genders)",
@@ -965,7 +963,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-produktion-all-genders/": "Praktikum Produktion (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-it-projektmanagement-und-koordination-all-genders/": "Werkstudent IT-Projektmanagement und -koordination (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/archive-specialist-all-genders/": "Archive Specialist (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-21062027-25062027/": "Sch\u00fclerpraktikum Industriemechanik 21.06.2027 - 25.06.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-07062027-11062027/": "Sch\u00fclerpraktikum Industriemechanik 07.06.2027 - 11.06.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-18052027-21052027/": "Sch\u00fclerpraktikum Industriemechanik 18.05.2027 - 21.05.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-26042027-30042027/": "Sch\u00fclerpraktikum Industriemechanik 26.04.2027 - 30.04.2027",
@@ -1049,7 +1046,8 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4908211101": "Team Lead / Manager Production  (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4917473101": "Team Lead, System Software/UI - Embedded Linux, ROS, C++ (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5001671101": "Working Student - Electrical Engineering (F/M/D)",
-    "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101": "Working Student \u2013 Legal Operations (F/M/D)"
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/4972247101": "Working Student \u2013 Legal Operations (F/M/D)",
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/5058255101": "Working Student Sales Enablement"
   },
   "Nvidia": {
     "https://jobs.nvidia.com/careers/job/893396315568-enterprise-sales-account-manager-%E2%80%93-hcls-dach-remote-switzerland?domain=nvidia.com": "Enterprise Sales Account Manager \u2013 Hcls Dach Remote Switzerland",
