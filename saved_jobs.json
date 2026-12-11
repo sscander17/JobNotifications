@@ -485,7 +485,6 @@
     "https://careers.ti.com/en/sites/CX/job/25012568/": "Analog Design Eng Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25012515/": "Applications Engineering Intern / Student Worker - Evaluation/Test of analog IC's Power Management Devices m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25012570/": "Analog Design Eng Intern m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25013090/": "Validation Engineer (m/f/d)",
     "https://careers.ti.com/en/sites/CX/job/25012926/": "Product Marketing Eng Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25013093/": "Project Management & Product Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25013295/": "Test Engineering Intern m/f/d",
@@ -498,11 +497,8 @@
     "https://careers.ti.com/en/sites/CX/job/25018470/": "Analog Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
-    "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's"
-  },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
+    "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's",
+    "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -830,13 +826,7 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.182372.html": "Azubi zum Kaufmann f\u00fcr Digitalisierungsmanagement (w/m/x) - Werk",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.180932.html": "Azubi zum Elektroniker f\u00fcr Automatisierungstechnik (w/m/x) - Werk [25 Pl\u00e4tze]"
   },
-  "Renesas Electronics": {
-    "https://jobs.renesas.com/job/principal-product-definition-engineer-f-m-d-in-munich-by-germany-jid-7365": "Principal Product Definition Engineer (f/m/d)",
-    "https://jobs.renesas.com/job/graduate-junior-technical-sales-engineer-f-m-d-in-munich-germany-jid-7407": "Graduate/Junior Technical Sales Engineer (f/m/d)",
-    "https://jobs.renesas.com/job/principal-eda-engineer-in-munich-by-germany-jid-7347": "Principal EDA Engineer",
-    "https://jobs.renesas.com/job/principal-technical-leader-for-automotive-systems-power-in-munich-bavaria-germany-jid-6285": "Principal Technical Leader for Automotive Systems Power",
-    "https://jobs.renesas.com/job/principal-analog-engineer-intelligent-power-devices-in-munich-germany-jid-6183": "Principal Analog Engineer - Intelligent Power Devices"
-  },
+  "Renesas Electronics": {},
   "Omnisent": {
     "https://join.com/companies/omnisent/16537199-cloud-engineer-f-m-d": "Cloud Engineer (f/m/d)Munich",
     "https://join.com/companies/omnisent/16537688-cybersecurity-engineer-f-m-d": "Cybersecurity Engineer (f/m/d)Munich",
@@ -855,6 +845,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/specialist-data-ai-consulting-governance-enablement-all-genders/": "Specialist Data & AI Consulting, Governance & Enablement (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-21062027-25062027/": "Sch\u00fclerpraktikum Industriemechanik 21.06.2027 - 25.06.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/strategieberater-business-development-ma-all-genders/": "Strategieberater Business Development & M&A (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-31052027-04062027/": "Sch\u00fclerpraktikum Industriemechanik 31.05.2027 - 04.06.2027",
