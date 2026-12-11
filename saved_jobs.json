@@ -85,8 +85,8 @@
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -829,7 +829,13 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.182372.html": "Azubi zum Kaufmann f\u00fcr Digitalisierungsmanagement (w/m/x) - Werk",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.180932.html": "Azubi zum Elektroniker f\u00fcr Automatisierungstechnik (w/m/x) - Werk [25 Pl\u00e4tze]"
   },
-  "Renesas Electronics": {},
+  "Renesas Electronics": {
+    "https://jobs.renesas.com/job/principal-product-definition-engineer-f-m-d-in-munich-by-germany-jid-7365": "Principal Product Definition Engineer (f/m/d)",
+    "https://jobs.renesas.com/job/graduate-junior-technical-sales-engineer-f-m-d-in-munich-germany-jid-7407": "Graduate/Junior Technical Sales Engineer (f/m/d)",
+    "https://jobs.renesas.com/job/principal-eda-engineer-in-munich-by-germany-jid-7347": "Principal EDA Engineer",
+    "https://jobs.renesas.com/job/principal-technical-leader-for-automotive-systems-power-in-munich-bavaria-germany-jid-6285": "Principal Technical Leader for Automotive Systems Power",
+    "https://jobs.renesas.com/job/principal-analog-engineer-intelligent-power-devices-in-munich-germany-jid-6183": "Principal Analog Engineer - Intelligent Power Devices"
+  },
   "Omnisent": {
     "https://join.com/companies/omnisent/16537199-cloud-engineer-f-m-d": "Cloud Engineer (f/m/d)Munich",
     "https://join.com/companies/omnisent/16537688-cybersecurity-engineer-f-m-d": "Cybersecurity Engineer (f/m/d)Munich",
