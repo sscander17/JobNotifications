@@ -131,6 +131,7 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4998863101": "People Analytics & AI Optimization Expert (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5040033101": "Production Technician (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5014633101": "Senior Deployment Engineer (m/f/d)",
+    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5079063101": "Senior Procurement Manager,  ARX Industries (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4956235101": "Senior Procurement Manager - Indirect (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5059247101": "Senior Production Planner (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4826680101": "Senior Safety Engineer (m/f/d) Reliability & Technical Solution",
@@ -196,10 +197,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-procurement-specialist-mfd": "Senior Procurement Specialist (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-gnc-engineer-mfd": "Senior GNC Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-technician-mfd": "Drone Technician (m/f/d)"
-  },
-  "Samsung": {
-    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Working-Student---Data-Engineering--SQL-Optimization---AI-for-Quality-Analytics--m-f-d-_R122822": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d)",
-    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Marketing---Account-Manager---Display_R122201": "Marketing & Account Manager - Display (m/f/d)"
   },
   "Quantum-Systems": {
     "https://career.quantum-systems.com/o/c-uas-training-demo-expert-mfd": "C-UAS Training & Demo Expert (m/f/d)",
@@ -411,7 +408,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-%28wmd%29-Natur-%2C-Ingenieur-oder-Computerwissenschaften/1454205433/": "Oberpfaffenhofen Studierende (wmd) Natur , Ingenieur oder Computerwissenschaften",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Bachelorarbeit-%28wmd%29-Softwareentwicklung-im-Bereich-Netzwerktechnik/1419814833/": "Oberpfaffenhofen Master Bachelorarbeit (wmd) Softwareentwicklung im Bereich Netzwerktechnik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-SDR-Prototype-Development-for-CommunicationSurveillance-Systems/1459558633/": "Oberpfaffenhofen Engineer (fmd) SDR Prototype Development for CommunicationSurveillance Systems",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-SDR-Prototypen-Entwicklung-f%C3%BCr-Funk-und-%C3%9Cberwachungssysteme/1459558533/": "Oberpfaffenhofen Ingenieurin (wmd) SDR Prototypen Entwicklung f\u00fcr Funk und \u00dcberwachungssysteme",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-in-Adaptiver-3GPP-NB-IoT-Zugang/1449786433/": "Oberpfaffenhofen Masterstudentin (wmd) in Adaptiver 3GPP NB IoT Zugang",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterrandin-%28wmd%29-Ortung-von-Z%C3%BCgen-mit-dem-zuk%C3%BCnftigen-mobilen-Kommunikationssystem/1464945033/": "Oberpfaffenhofen Masterrandin (wmd) Ortung von Z\u00fcgen mit dem zuk\u00fcnftigen mobilen Kommunikationssystem",
@@ -452,11 +448,12 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-PhysikLuft-und-Raumfahrttechnik/1407550033/": "Oberpfaffenhofen Masterstudentin (wmd) PhysikLuft und Raumfahrttechnik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-Konstruktion-und-mechanische-Integration-einer-taktilen-Roboterhaut/1464915233/": "Oberpfaffenhofen Masterstudentin (wmd) Konstruktion und mechanische Integration einer taktilen Roboterhaut",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master%C2%B4s-student-%28fmx%29-Design-and-mechanical-integration-of-a-tactile-robotic-skin/1464915333/": "Oberpfaffenhofen Master\u00b4s student (fmx) Design and mechanical integration of a tactile robotic skin",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-%28Geo-%29Informatikerin-%28wmd%29-Softwareentwicklung-EO-Datenmanagement/1463378033/": "Oberpfaffenhofen (Geo )Informatikerin (wmd) Softwareentwicklung EO Datenmanagement",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Assistenz-%28wmd%29-Leitung-des-Sekretariats-Organisation-von-Kampagnen/1462413133/": "Oberpfaffenhofen Assistenz (wmd) Leitung des Sekretariats Organisation von Kampagnen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Einrichtungscontrollerin-%28wmd%29/1465004833/": "Oberpfaffenhofen Einrichtungscontrollerin (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Konstruktion-und-Validierung-eines-Roboterfingers/1418200533/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Konstruktion und Validierung eines Roboterfingers"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Konstruktion-und-Validierung-eines-Roboterfingers/1418200533/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Konstruktion und Validierung eines Roboterfingers",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-%28Geo-%29Informatikerin-%28wmd%29-Softwareentwicklung-EO-Datenmanagement/1463378033/": "Oberpfaffenhofen (Geo )Informatikerin (wmd) Softwareentwicklung EO Datenmanagement"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -508,6 +505,7 @@
     "https://careers.amd.com/careers-home/jobs/97248": "Principle Agentic Software Developer"
   },
   "BMW Group": {
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202687.html": "Praktikant Entwicklung Achskomponenten und Fahrwerkskonzepte (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201529.html": "Praktikant Fuhrparkmanagement und Fahrzeugerprobung BMW M (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.203010.html": "Praktikant KI-gest\u00fctzte Softwareentwicklung (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202971.html": "Masterand KI-gest\u00fctzte Entwicklung von Leistungselektronik (w/m/x)",
@@ -1128,6 +1126,7 @@
   "OHB System AG": {
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9006?c=career-ohb": "Senior Engineer Power and Analog Electronics (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8538?c=career-ohb": "Analog Electronics Design Engineer (f/m/d)",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8261?c=career-ohb": "Teamleiter:in f\u00fcr die Elektronik-Fertigung (m,w,d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9178?c=career-ohb": "Praktikant:in Elektronikentwicklung \u2013 Quantenkommunikation (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9097?c=career-ohb": "Project Manager (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9157?c=career-ohb": "Informations- und Konfigurationsmanager:in (m/w/d)",
@@ -1154,7 +1153,6 @@
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8940?c=career-ohb": "Manager:in Business Development (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8983?c=career-ohb": "Key Account Manager (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8938?c=career-ohb": "Systems Engineer Instruments",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8261?c=career-ohb": "Teamleiter:in f\u00fcr die Elektronik-Fertigung (m,w,d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8810?c=career-ohb": "Systems Engineer Quantum Technologies (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8807?c=career-ohb": "Working Student, End User Services (f/m/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7600?c=career-ohb": "Systems Engineer",
