@@ -6,7 +6,6 @@
     "https://helsing.ai/jobs/4941957101?gh_jid=4941957101": "AI Research Intern (PhD) \u2013 3D Computer Vision",
     "https://helsing.ai/jobs/5056839101?gh_jid=5056839101": "Associate Director - Air Defence",
     "https://helsing.ai/jobs/5044683101?gh_jid=5044683101": "Associate Programme Manager - Air Defence",
-    "https://helsing.ai/jobs/5059749101?gh_jid=5059749101": "Computational Aerodynamics Engineer",
     "https://helsing.ai/jobs/5044261101?gh_jid=5044261101": "Controller/in - \u00d6ffentliches Preisrecht & Kalkulation (m/w/d)",
     "https://helsing.ai/jobs/5044242101?gh_jid=5044242101": "Controller Public Pricing Law",
     "https://helsing.ai/jobs/4516967101?gh_jid=4516967101": "Deployed AI Engineer",
@@ -453,7 +452,9 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studien-und-Abschlussarbeit-%28wmd%29-Konstruktion-und-Validierung-eines-Roboterfingers/1418200533/": "Oberpfaffenhofen Studien und Abschlussarbeit (wmd) Konstruktion und Validierung eines Roboterfingers",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-%28Geo-%29Informatikerin-%28wmd%29-Softwareentwicklung-EO-Datenmanagement/1463378033/": "Oberpfaffenhofen (Geo )Informatikerin (wmd) Softwareentwicklung EO Datenmanagement"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-%28Geo-%29Informatikerin-%28wmd%29-Softwareentwicklung-EO-Datenmanagement/1463378033/": "Oberpfaffenhofen (Geo )Informatikerin (wmd) Softwareentwicklung EO Datenmanagement",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Safety-und-Compliance-Monitoring-Managerin-%28wmd%29/1466332533/": "Oberpfaffenhofen Safety und Compliance Monitoring Managerin (wmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Entwicklungsingenieurin-%28wmd%29/1466325133/": "Oberpfaffenhofen Entwicklungsingenieurin (wmd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -488,6 +489,33 @@
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's",
     "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d"
+  },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
+  },
+  "Analog Devices": {
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Engineer-Software-Products-Applications_R269825": "Staff Engineer Software Products Applications",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Director-Software-Products-Applications_R269824": "Director Software Products Applications",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Senior-Principal-Account-Manager--Field-Sales_R267378": "Senior Principal Account Manager, Field Sales",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Engineer--Field-Applications_R269194": "Staff Engineer, Field Applications",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Account-Manager--Field-Sales_R269193": "Account Manager, Field Sales",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086": "RF & Embedded Software Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Associate-Engineer--Field-Sales_R267396": "Associate Engineer, Field Sales",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Engineer--Field-Applications-Engineer_R267550": "Engineer, Field Applications Engineer",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Field-Robotics-Systems-Engineer_R267553": "Field Sales Engineer - Robotics",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Associate-Field-Applications-Engineer--Digital-Healthcare_R268084": "Associate Field Applications Engineer, Digital Healthcare",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/NCG---Business-FAE-Track_R267693": "NCG - Business FAE Track",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/NCG---System-Platform-FAE-Track_R267692": "NCG - System Platform FAE Track",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Analog-Design-Engineering-Intern_R267032-1": "Analog Design Engineering Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Senior-Director--DataX-Business---Ecosystem_R267244": "Senior Director, DataX Business & Ecosystem",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Applications-Engineering---Field-Applications-Intern_R267087": "Applications Engineering - Field Applications Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Field-Sales-Engineer_R267485": "Field Sales Engineer",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Principal-AI--ML-Robotics-Engineer---Environmental-Perception_R267084": "Principal AI/ ML Robotics Engineer - Environmental Perception",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/FY27-Engineering-Graduate--Field-Applications-_R266836": "FY27 Graduate Field Applications Engineer",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Limerick/Design-Analysis-Enablement-Engineer_R266599": "CAD Engineer - Mixed Signal Simulations",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/FY27-Electronic-Engineering-Graduate-Opportunities_R266924": "FY27 Electronic Engineering Graduate Opportunities",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/FY27-Field-Applications-Engineer-Intern_R266838": "FY27 Field Applications Engineer Intern",
+    "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/Staff-Customer-System-Measurement-Engineer_R265671": "Staff ATE Customer System Measurement Engineer"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -855,6 +883,7 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/ausbildung-industriekaufmann/-frau-all-genders-fuer-das-ausbildungsjahr-2027/": "Ausbildung Industriekaufmann/-frau (all genders) f\u00fcr das Ausbildungsjahr 2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-lean-management-all-genders-1/": "Praktikum Lean Management (all genders) 1",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/girlsday-2027-muenchen/": "Girls'Day 2027 - M\u00fcnchen",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/zerspanungsfachkraft-zum-entgraten-am-handarbeitsplatz-all-genders/": "Zerspanungsfachkraft zum Entgraten am Handarbeitsplatz (all genders)",
@@ -1124,6 +1153,7 @@
     "https://jobs.nvidia.com/careers/job/893391194974-project-technical-delivery-manager-remote-germany?domain=nvidia.com": "Project Technical Delivery Manager Remote Germany"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9191?c=career-ohb": "Systems Engineer - Instrument Performance & Calibration (m/f/d) - copy",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9006?c=career-ohb": "Senior Engineer Power and Analog Electronics (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8538?c=career-ohb": "Analog Electronics Design Engineer (f/m/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8261?c=career-ohb": "Teamleiter:in f\u00fcr die Elektronik-Fertigung (m,w,d)",
