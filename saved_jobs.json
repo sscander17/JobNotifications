@@ -28,7 +28,6 @@
     "https://helsing.ai/jobs/4879386101?gh_jid=4879386101": "HPC Systems Administrator",
     "https://helsing.ai/jobs/5048559101?gh_jid=5048559101": "Integrated Product Support (IPS) Manager, Technical Documentation (S1000D)",
     "https://helsing.ai/jobs/4893273101?gh_jid=4893273101": "IT Engineer",
-    "https://helsing.ai/jobs/5013785101?gh_jid=5013785101": "(Junior) Customs Manager",
     "https://helsing.ai/jobs/4976946101?gh_jid=4976946101": "Kreditorenbuchhalter (m/w/d)",
     "https://helsing.ai/jobs/5010746101?gh_jid=5010746101": "Lagermitarbeiter (m/w/d)",
     "https://helsing.ai/jobs/5033029101?gh_jid=5033029101": "Lead Indirect Tax",
@@ -80,8 +79,8 @@
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5040443101?gh_jid=5040443101": "Senior Warhead Engineer \u2013 Lethality Centre of Excellence ",
-    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -195,10 +194,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-procurement-specialist-mfd": "Senior Procurement Specialist (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-gnc-engineer-mfd": "Senior GNC Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-technician-mfd": "Drone Technician (m/f/d)"
-  },
-  "Samsung": {
-    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Working-Student---Data-Engineering--SQL-Optimization---AI-for-Quality-Analytics--m-f-d-_R122822": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d)",
-    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Marketing---Account-Manager---Display_R122201": "Marketing & Account Manager - Display (m/f/d)"
   },
   "Quantum-Systems": {
     "https://career.quantum-systems.com/o/c-uas-training-demo-expert-mfd": "C-UAS Training & Demo Expert (m/f/d)",
@@ -1016,6 +1011,7 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/power-electronics-engineer-all-genders-emosys-gmbh/": "Power Electronics Engineer (all genders) - eMoSys GmbH"
   },
   "Cariad": {
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-AI-Platform-&-Integration-Architect-%28fmd%29-80807/1456172933/": "(Senior) AI Platform & Integration Architect (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-AI-System-&-Agent-Architect-%28fmd%29-80807/1456173333/": "(Senior) AI System & Agent Architect (f/m/d)",
@@ -1024,8 +1020,7 @@
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-%28Senior%29-Agentic-AI-Algorithm-Engineer-%28fmd%29-80807/1456171933/": "(Senior) Agentic AI Algorithm Engineer (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-Vice-President-R&D-AI-Factory-%28fmd%29-80807/1455727033/": "Vice President R&D AI Factory (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-Principal-AI-Architect-%28fmd%29-80807/1455727633/": "Principal AI Architect (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Working-Student-Project-Coordination-and-Organization-%28fmd%29-38442/1462842633/": "Working Student - Project Coordination and Organization (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Senior-Android-Developer-Boutique-Store-%28T2-CC%29-%28fmd%29-85053/1452029833/": "Senior Android Developer - Boutique Store - (T2-CC) (f/m/d)"
+    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Working-Student-Project-Coordination-and-Organization-%28fmd%29-38442/1462842633/": "Working Student - Project Coordination and Organization (f/m/d)"
   },
   "NavVis": {
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5059150101": "Business Development Specialist",
@@ -1125,6 +1120,7 @@
     "https://jobs.nvidia.com/careers/job/893391194974-project-technical-delivery-manager-remote-germany?domain=nvidia.com": "Project Technical Delivery Manager Remote Germany"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9009?c=career-ohb": "Systems Engineer - Systems Engineer - Embedded Image Processing & Computer Vision (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9191?c=career-ohb": "Systems Engineer - Instrument Performance & Calibration (m/f/d) - copy",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9006?c=career-ohb": "Senior Engineer Power and Analog Electronics (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8538?c=career-ohb": "Analog Electronics Design Engineer (f/m/d)",
@@ -1150,7 +1146,6 @@
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9042?c=career-ohb": "System Engineer Earth Observation Applications & Data Processing (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7126?c=career-ohb": "Subsystem Ingenieur:in (m/w/d) Kommunikationstechnik",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8521?c=career-ohb": "Subproject Manager (f/m/d)",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9009?c=career-ohb": "Systems Engineer - Systems Engineer - Embedded Image Processing & Computer Vision (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8983?c=career-ohb": "Key Account Manager (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8938?c=career-ohb": "Systems Engineer Instruments",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8810?c=career-ohb": "Systems Engineer Quantum Technologies (m/f/d)",
