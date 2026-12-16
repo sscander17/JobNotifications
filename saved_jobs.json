@@ -405,7 +405,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Hausmeisterin-%28wmd%29-Region-S%C3%BCd/1460292233/": "Oberpfaffenhofen Hausmeisterin (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterandin-%28wmd%29-Vergleich-Bayesscher-Sch%C3%A4tzer-f%C3%BCr-UWB-Positionierung-mit-Random-Access/1445227733/": "Oberpfaffenhofen Masterandin (wmd) Vergleich Bayesscher Sch\u00e4tzer f\u00fcr UWB Positionierung mit Random Access",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Werkstudentin-%28wmd%29-Natur-oder-Geowissenschaften/1453745233/": "Oberpfaffenhofen Werkstudentin (wmd) Natur oder Geowissenschaften",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-PhysikLuft-und-Raumfahrttechnik/1407550033/": "Oberpfaffenhofen Masterstudentin (wmd) PhysikLuft und Raumfahrttechnik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Safety-und-Compliance-Monitoring-Managerin-%28wmd%29/1466332533/": "Oberpfaffenhofen Safety und Compliance Monitoring Managerin (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Technologien-der-adaptiven-Optik-f%C3%BCr-die-optische-Freiraumkommunikation/1424193133/": "Oberpfaffenhofen Ingenieurin (wmd) Technologien der adaptiven Optik f\u00fcr die optische Freiraumkommunikation",
@@ -451,7 +450,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-Final-Year-Thesis-%28mfd%29-Design-and-Validation-of-a-Robotic-Finger/1418200633/": "Oberpfaffenhofen Undergraduate and Final Year Thesis (mfd) Design and Validation of a Robotic Finger",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Comparison-of-Bayesian-Estimators-for-random-access-UWB-positioning/1445227833/": "Oberpfaffenhofen Master Thesis Comparison of Bayesian Estimators for random access UWB positioning",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Student-%28fmx%29-Localizing-Trains-with-the-Future-Railway-Mobile-Communication-System/1464945133/": "Oberpfaffenhofen Master Thesis Student (fmx) Localizing Trains with the Future Railway Mobile Communication System",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Adaptive-Optics-Technologies-for-Free-Space-Optical-Communication/1424193233/": "Oberpfaffenhofen Engineer (fmx) Adaptive Optics Technologies for Free Space Optical Communication"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Adaptive-Optics-Technologies-for-Free-Space-Optical-Communication/1424193233/": "Oberpfaffenhofen Engineer (fmx) Adaptive Optics Technologies for Free Space Optical Communication",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-der-Natur-oder-Geowissenschaften-%28wmd%29/1453745233/": "Oberpfaffenhofen Studierende der Natur oder Geowissenschaften (wmd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -824,7 +824,6 @@
   },
   "Renesas Electronics": {
     "https://jobs.renesas.com/job/principal-product-definition-engineer-f-m-d-in-munich-by-germany-jid-7365": "Principal Product Definition Engineer (f/m/d)",
-    "https://jobs.renesas.com/job/principal-eda-engineer-in-munich-by-germany-jid-7347": "Principal EDA Engineer",
     "https://jobs.renesas.com/job/principal-technical-leader-for-automotive-systems-power-in-munich-bavaria-germany-jid-6285": "Principal Technical Leader for Automotive Systems Power",
     "https://jobs.renesas.com/job/principal-analog-engineer-intelligent-power-devices-in-munich-germany-jid-6183": "Principal Analog Engineer - Intelligent Power Devices"
   },
