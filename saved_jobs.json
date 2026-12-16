@@ -78,8 +78,8 @@
     "https://helsing.ai/jobs/5042583101?gh_jid=5042583101": "Senior Systems Engineer - Mission System Compute Platform",
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -208,6 +208,7 @@
     "https://career.quantum-systems.com/o/cloud-security-engineer-mfd": "Cloud Security Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-security-manager-mfd-3": "Corporate Security Manager (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-security-manager-mfd-quantum-frontline-industries": "Corporate Security Manager (m/f/d) - Quantum Frontline Industries",
+    "https://career.quantum-systems.com/o/global-situation-monitoring-travel-security-manger-mfd": "Global Situation Monitoring & Travel Security Manger (m/f/d)",
     "https://career.quantum-systems.com/o/it-system-administrator-windows-mfd": "IT System Administrator Windows (m/f/d)",
     "https://career.quantum-systems.com/o/network-engineer-mfd": "Network Engineer \u200b(m/f/d)",
     "https://career.quantum-systems.com/o/security-architect-mfd": "Security Architect (m/f/d)",
@@ -486,9 +487,6 @@
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's",
     "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d"
-  },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -966,7 +964,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-18052027-21052027/": "Sch\u00fclerpraktikum Industriemechanik 18.05.2027 - 21.05.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-26042027-30042027/": "Sch\u00fclerpraktikum Industriemechanik 26.04.2027 - 30.04.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-19042027-23042027/": "Sch\u00fclerpraktikum Industriemechanik 19.04.2027 - 23.04.2027",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-industriemechanik-30032027-02042027/": "Sch\u00fclerpraktikum Industriemechanik 30.03.2027 - 02.04.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-manufacturing-engineering-nc-programmierung-all-genders/": "Praktikum Manufacturing Engineering NC-Programmierung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/duales-studium-data-science-und-kuenstliche-intelligenz-fuer-den-start-2027/": "Duales Studium Data Science und K\u00fcnstliche Intelligenz f\u00fcr den Start 2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/duales-studium-informatik-fuer-den-start-2027/": "Duales Studium Informatik f\u00fcr den Start 2027",
