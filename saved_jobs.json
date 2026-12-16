@@ -78,8 +78,8 @@
     "https://helsing.ai/jobs/5042583101?gh_jid=5042583101": "Senior Systems Engineer - Mission System Compute Platform",
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
-    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -108,7 +108,6 @@
     "https://helsing.ai/jobs/4948293101?gh_jid=4948293101": "Technical Logistical Support (TLB) Manager",
     "https://helsing.ai/jobs/5026460101?gh_jid=5026460101": "Test Engineer - Environmental ",
     "https://helsing.ai/jobs/5026473101?gh_jid=5026473101": "Test Engineer - Ground",
-    "https://helsing.ai/jobs/4980357101?gh_jid=4980357101": "Treasury Specialist",
     "https://helsing.ai/jobs/4979778101?gh_jid=4979778101": "UAS Flight Operations Manager - Germany",
     "https://helsing.ai/jobs/4964970101?gh_jid=4964970101": "Warehouse Clerk ",
     "https://helsing.ai/jobs/4963213101?gh_jid=4963213101": "Warehouse Operator"
@@ -452,7 +451,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Student-%28fmx%29-Localizing-Trains-with-the-Future-Railway-Mobile-Communication-System/1464945133/": "Oberpfaffenhofen Master Thesis Student (fmx) Localizing Trains with the Future Railway Mobile Communication System",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Adaptive-Optics-Technologies-for-Free-Space-Optical-Communication/1424193233/": "Oberpfaffenhofen Engineer (fmx) Adaptive Optics Technologies for Free Space Optical Communication",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-der-Natur-oder-Geowissenschaften-%28wmd%29/1453745233/": "Oberpfaffenhofen Studierende der Natur oder Geowissenschaften (wmd)",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studentin-%28wmd%29-Grafik-und-Social-Media/1466929833/": "Oberpfaffenhofen Studentin (wmd) Grafik und Social Media"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -1119,6 +1119,7 @@
     "https://jobs.nvidia.com/careers/job/893391194974-project-technical-delivery-manager-remote-germany?domain=nvidia.com": "Project Technical Delivery Manager Remote Germany"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9194?c=career-ohb": "Project Manager - Electronic Systems Development (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9009?c=career-ohb": "Systems Engineer - Systems Engineer - Embedded Image Processing & Computer Vision (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9191?c=career-ohb": "Systems Engineer - Instrument Performance & Calibration (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9006?c=career-ohb": "Senior Engineer Power and Analog Electronics (m/f/d)",
