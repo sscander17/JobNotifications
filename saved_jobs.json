@@ -6,6 +6,7 @@
     "https://helsing.ai/jobs/4941957101?gh_jid=4941957101": "AI Research Intern (PhD) \u2013 3D Computer Vision",
     "https://helsing.ai/jobs/5056839101?gh_jid=5056839101": "Associate Director - Air Defence",
     "https://helsing.ai/jobs/5044683101?gh_jid=5044683101": "Associate Programme Manager - Air Defence",
+    "https://helsing.ai/jobs/5059749101?gh_jid=5059749101": "Computational Aerodynamics Engineer",
     "https://helsing.ai/jobs/5044261101?gh_jid=5044261101": "Controller/in - \u00d6ffentliches Preisrecht & Kalkulation (m/w/d)",
     "https://helsing.ai/jobs/5044242101?gh_jid=5044242101": "Controller Public Pricing Law",
     "https://helsing.ai/jobs/4516967101?gh_jid=4516967101": "Deployed AI Engineer",
@@ -76,8 +77,8 @@
     "https://helsing.ai/jobs/5042583101?gh_jid=5042583101": "Senior Systems Engineer - Mission System Compute Platform",
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -436,7 +437,6 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Dynamische-und-reaktive-Robotermanipulation/1459262933/": "Oberpfaffenhofen Ingenieurin (wmd) Dynamische und reaktive Robotermanipulation",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-der-Natur-oder-Geowissenschaften-%28wmd%29/1453745233/": "Oberpfaffenhofen Studierende der Natur oder Geowissenschaften (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Software-development-of-secure-IP-based-protocols-for-satellite-communications/1407538233/": "Oberpfaffenhofen Engineer (fmx) Software development of secure IP based protocols for satellite communications",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studentin-%28wmd%29-Grafik-und-Social-Media/1466929833/": "Oberpfaffenhofen Studentin (wmd) Grafik und Social Media",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Informationstechnikerin%2C-Informatikerin-%28wmd%29-IT-Security-Engineering/1438268333/": "Oberpfaffenhofen Informationstechnikerin, Informatikerin (wmd) IT Security Engineering",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Bachelorarbeit-%28wmd%29-Softwareentwicklung-im-Bereich-Netzwerktechnik/1419814833/": "Oberpfaffenhofen Master Bachelorarbeit (wmd) Softwareentwicklung im Bereich Netzwerktechnik",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458888533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
@@ -449,7 +449,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-SDR-Prototype-Development-for-CommunicationSurveillance-Systems/1459558633/": "Oberpfaffenhofen Engineer (fmd) SDR Prototype Development for CommunicationSurveillance Systems",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterandin-%28wmd%29-Vergleich-Bayesscher-Sch%C3%A4tzer-f%C3%BCr-UWB-Positionierung-mit-Random-Access/1445227733/": "Oberpfaffenhofen Masterandin (wmd) Vergleich Bayesscher Sch\u00e4tzer f\u00fcr UWB Positionierung mit Random Access",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458268533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458268533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Studentin-%28wmd%29-Grafik-und-Social-Media/1466929833/": "Oberpfaffenhofen Studentin (wmd) Grafik und Social Media"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -847,6 +848,8 @@
     "https://join.com/companies/omnisent/16537701-ui-ux-designer-f-m-d": "UI/UX Designer (f/m/d)Munich"
   },
   "MTU Aero Engines": {
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-it-projektmanagement-und-koordination-all-genders-1/": "Werkstudent IT-Projektmanagement und -koordination (all genders) 1",
+    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-baumanagement-all-genders/": "Werkstudent Baumanagement (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-technologie-vorauslegung-all-genders/": "Werkstudent Technologie & Vorauslegung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/ausbildung-industriekaufmann/-frau-all-genders-fuer-das-ausbildungsjahr-2027/": "Ausbildung Industriekaufmann/-frau (all genders) f\u00fcr das Ausbildungsjahr 2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-lean-management-all-genders-1/": "Praktikum Lean Management (all genders) 1",
@@ -972,7 +975,6 @@
     "https://www.mtu.de/careers/online-job-market/job-posting/working-student-digital-community-microsoft-365-communication-all-genders/": "Working Student Digital Community & Microsoft 365 Communication (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-manufacturing-engineering-produktionsplanung-/-automation-all-genders/": "Praktikum Manufacturing Engineering - Produktionsplanung / Automation (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/process-designer-record-to-report-finance-transformation-all-genders/": "Process Designer Record-to-Report - Finance Transformation (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/sap-security-specialist-all-genders/": "SAP Security Specialist (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/automation-specialist-all-genders/": "Automation Specialist (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/deutsch-und/oder-englischsprachige-fachkraft/erzieherin-all-genders/": "Deutsch- und/oder englischsprachige Fachkraft/Erzieher:in (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-triebwerksinstandsetzung-neubau-all-genders/": "Praktikum Triebwerksinstandsetzung & Neubau (all genders)",
@@ -1001,7 +1003,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/masterarbeit-strukturmechanik/": "Masterarbeit: Strukturmechanik",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-projekt-management-technologie-entwicklung-all-genders/": "Werkstudent Projekt Management - Technologie & Entwicklung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikant-data-science-im-bereich-engine-health-monitoring-all-genders/": "Praktikant Data Science im Bereich Engine Health Monitoring (all genders)",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-baumanagement-all-genders/": "Werkstudent Baumanagement (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-digitale-transformation-all-genders/": "Werkstudent Digitale Transformation (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-projekt-management-technologie-entwicklung-all-genders/": "Praktikum Projekt Management - Technologie & Entwicklung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/fpga-/-embedded-software-engineer-all-genders-emosys-gmbh/": "FPGA / Embedded Software Engineer (all genders) - eMoSys GmbH",
