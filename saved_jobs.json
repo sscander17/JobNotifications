@@ -372,6 +372,12 @@
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4807744101": "Head of C-UAS Mission Software (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5048147101": "Head of Product (m/w/d)\t\t",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042714101": "IT Administrator / IT Support Specialist (m/f/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082976101": "(Junior) Development Engineer Launch Systems (m/w/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082999101": "(Junior) DevOps Engineer \u2013 Software Infrastructure (m/w/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082995101": "(Junior) Embedded Software Engineer \u2013 Platform (m/w/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082979101": "(Junior) Flight Physics & Flight Controls Engineer (m/w/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082983101": "(Junior) Flight Test Engineer - Drones (m/w/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5082993101": "(Junior) Radar Software Engineer for Drone Systems (m/w/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5072646101": "Quality & Compliance Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5072654101": "Quality Manager (with Compliance Scope) (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042679101": "Working Student Finance (m/w/d)\t "
@@ -447,9 +453,9 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterandin-%28wmd%29-Vergleich-Bayesscher-Sch%C3%A4tzer-f%C3%BCr-UWB-Positionierung-mit-Random-Access/1445227733/": "Oberpfaffenhofen Masterandin (wmd) Vergleich Bayesscher Sch\u00e4tzer f\u00fcr UWB Positionierung mit Random Access",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458268533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studentin-%28wmd%29-Grafik-und-Social-Media/1466929833/": "Oberpfaffenhofen Studentin (wmd) Grafik und Social Media",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Entwicklungsingenieurin-%28wmd%29/1466325133/": "Oberpfaffenhofen Entwicklungsingenieurin (wmd)"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Entwicklungsingenieurin-%28wmd%29/1466325133/": "Oberpfaffenhofen Entwicklungsingenieurin (wmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
@@ -475,7 +481,6 @@
     "https://careers.ti.com/en/sites/CX/job/25013295/": "Test Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25013293/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25015770/": "Manufacturing Engineering Intern m/f/d",
-    "https://careers.ti.com/en/sites/CX/job/25015981/": "Quality Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018045/": "Applications Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018407/": "Metrology Equipment Technician / Techniker Messtechnik m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25018495/": "Validation / Characterization Engineering Intern m/f/d",
@@ -483,7 +488,8 @@
     "https://careers.ti.com/en/sites/CX/job/25019748/": "System Engineer m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020204/": "Design Verification Engineer m/w/d",
     "https://careers.ti.com/en/sites/CX/job/25020219/": "Applications Engineering in Power Management IC's",
-    "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d"
+    "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d",
+    "https://careers.ti.com/en/sites/CX/job/25020603/": "Validation Engineer - Early Career m/f/d"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
