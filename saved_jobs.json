@@ -49,6 +49,7 @@
     "https://helsing.ai/jobs/4862537101?gh_jid=4862537101": "Procurement Project Manager",
     "https://helsing.ai/jobs/4947377101?gh_jid=4947377101": "Product Manager, Autonomous Systems Command & Control",
     "https://helsing.ai/jobs/5034019101?gh_jid=5034019101": "Product Manager - Autonomy ",
+    "https://helsing.ai/jobs/5083221101?gh_jid=5083221101": "Product Manager \u2013 Integrated Mission Systems",
     "https://helsing.ai/jobs/4999686101?gh_jid=4999686101": "Product Manager \u2013 Perception & Sensor Fusion - Air",
     "https://helsing.ai/jobs/4820991101?gh_jid=4820991101": "Produktionsmitarbeiter / Monteur",
     "https://helsing.ai/jobs/5025576101?gh_jid=5025576101": "Programme Procurement and Partnership Manager",
@@ -190,10 +191,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-procurement-specialist-mfd": "Senior Procurement Specialist (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-gnc-engineer-mfd": "Senior GNC Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-technician-mfd": "Drone Technician (m/f/d)"
-  },
-  "Samsung": {
-    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Working-Student---Data-Engineering--SQL-Optimization---AI-for-Quality-Analytics--m-f-d-_R122822": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d)",
-    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Marketing---Account-Manager---Display_R122201": "Marketing & Account Manager - Display (m/f/d)"
   },
   "Quantum-Systems": {
     "https://career.quantum-systems.com/o/c-uas-training-demo-expert-mfd": "C-UAS Training & Demo Expert (m/f/d)",
@@ -891,7 +888,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/ausbildung-fluggeraetmechaniker-all-genders-fuer-das-ausbildungsjahr-2027-1/": "Ausbildung Flugger\u00e4tmechaniker (all genders) f\u00fcr das Ausbildungsjahr 2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schnupperstudium-sommerferien-2027/": "Schnupperstudium Sommerferien 2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schnupperstudium-osterferien-2027/": "Schnupperstudium Osterferien 2027",
-    "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/zerspanungsfachkraft-all-genders-3/": "Zerspanungsfachkraft (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/werkstudent-data-science-/-data-engineering-all-genders/": "Werkstudent Data Science / Data Engineering (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-oberflaechenbeschichtung-08022027-12022027/": "Sch\u00fclerpraktikum Oberfl\u00e4chenbeschichtung 08.02.2027 - 12.02.2027",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/schuelerpraktikum-oberflaechenbeschichtung-30032027-02042027/": "Sch\u00fclerpraktikum Oberfl\u00e4chenbeschichtung 30.03.2027 - 02.04.2027",
@@ -1009,15 +1005,15 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/power-electronics-engineer-all-genders-emosys-gmbh/": "Power Electronics Engineer (all genders) - eMoSys GmbH"
   },
   "Cariad": {
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333/": "AI Platform Engineer (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433/": "Data Governance Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533/": "AI FinOps Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433/": "Data Governance Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333/": "AI Platform Engineer (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-Advanced-Clustering-of-Road-Condition-Data-%28fmd%29-85053/1466786633/": "Internship - Advanced Clustering of Road Condition Data (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)"
   },
   "NavVis": {
