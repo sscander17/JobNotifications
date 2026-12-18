@@ -366,6 +366,7 @@
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5040406101": "FP&A Manager (m/w/d)\t ",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4966334101": "Full Stack Engineer \u2013 Frontend Focus (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4967950101": "Head of Communications & Marketing (m/f/d)",
+    "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4584007101": "Head of Computer Vision Engineering (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/4807744101": "Head of C-UAS Mission Software (m/f/d)",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5048147101": "Head of Product (m/w/d)\t\t",
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042714101": "IT Administrator / IT Support Specialist (m/f/d)",
@@ -395,7 +396,6 @@
   "DLR": {
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master%C2%B4s-student-%28fmx%29-Design-and-mechanical-integration-of-a-tactile-robotic-skin/1464915333/": "Oberpfaffenhofen Master\u00b4s student (fmx) Design and mechanical integration of a tactile robotic skin",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Student-in-Physics-or-Aerospace-Engineering-for-investigating-multi-aperture-concept/1407550133/": "Oberpfaffenhofen Master Thesis Student in Physics or Aerospace Engineering for investigating multi aperture concept",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Safety-und-Compliance-Monitoring-Managerin-%28wmd%29/1466332533/": "Oberpfaffenhofen Safety und Compliance Monitoring Managerin (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-%28wmd%29-Natur-%2C-Ingenieur-oder-Computerwissenschaften/1454205433/": "Oberpfaffenhofen Studierende (wmd) Natur , Ingenieur oder Computerwissenschaften",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Undergraduate-and-dissertation-project-%28mfd%29-Zonal-communication-architecture-for-robotic-hands/1423443733/": "Oberpfaffenhofen Undergraduate and dissertation project (mfd) Zonal communication architecture for robotic hands",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Entwicklungsingenieurin-%28wmd%29/1466325133/": "Oberpfaffenhofen Entwicklungsingenieurin (wmd)",
@@ -454,7 +454,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Thesis-Adaptive-3GPP-Narrowband-Internet-of-Things-%28NB-IoT%29-Access-and-Transmission-%28mfd%29/1449786533/": "Oberpfaffenhofen Master Thesis Adaptive 3GPP Narrowband Internet of Things (NB IoT) Access and Transmission (mfd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterstudentin-%28wmd%29-in-Adaptiver-3GPP-NB-IoT-Zugang/1449786433/": "Oberpfaffenhofen Masterstudentin (wmd) in Adaptiver 3GPP NB IoT Zugang",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-Elektrotechnik-%28wmd%29-SAR-Missionen/1458888533/": "Oberpfaffenhofen Ingenieurin Elektrotechnik (wmd) SAR Missionen",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Unity-Developer-%28wmd%29/1429045433/": "Oberpfaffenhofen Unity Developer (wmd)"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Unity-Developer-%28wmd%29/1429045433/": "Oberpfaffenhofen Unity Developer (wmd)",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Safety-und-Compliance-Monitoring-Managerin-%28wmd%29/1466332533/": "Oberpfaffenhofen Safety und Compliance Monitoring Managerin (wmd)"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
