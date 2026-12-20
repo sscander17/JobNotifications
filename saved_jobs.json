@@ -705,7 +705,9 @@
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200299.html": "Praktikum Events &amp; Kommunikation BMW Oberklasse (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199909.html": "Doktorand markerloses Augmented-Reality-Tracking f\u00fcr Fahrzeuge (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.199698.html": "Praktikant Automatisierung, Data Analytics &amp; AI im Finance (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.194623.html": "Praktikant Beratung und Organisation (m/w/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.184620.html": "Praktikant automatisierte Fahrfunktionen - Human Factors &amp; Datenanalyse (w/m/x)",
+    "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.177727.html": "Werkstudent Digitalisierung und KI im Facility Management (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.172625.html": "Praktikant Sales Steering (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201412.html": "Praktikant Finanzen, Controlling, Risikomanagement &amp; H\u00e4ndlerbetriebswirtschaft im Vertrieb (w/m/x)",
     "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.201350.html": "Praktikant Digitale Transformation und Enablement (w/m/x)",
@@ -1018,15 +1020,15 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/power-electronics-engineer-all-genders-emosys-gmbh/": "Power Electronics Engineer (all genders) - eMoSys GmbH"
   },
   "Cariad": {
-    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533/": "AI FinOps Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333/": "AI Platform Engineer (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433/": "Data Governance Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333/": "AI Platform Engineer (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533/": "AI FinOps Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-Advanced-Clustering-of-Road-Condition-Data-%28fmd%29-85053/1466786633/": "Internship - Advanced Clustering of Road Condition Data (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)"
   },
   "NavVis": {
