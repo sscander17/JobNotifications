@@ -203,6 +203,7 @@
     "https://career.quantum-systems.com/o/prototyping-engineer-mfd-9": "Prototyping Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/prototyping-engineer-mfd-test-benches-validation-1": "Prototyping Engineer (m/f/d) \u2013 Test Benches & Validation",
     "https://career.quantum-systems.com/o/prototyping-engineer-n3xt-mfd": "Prototyping Engineer N3XT (m/f/d)",
+    "https://career.quantum-systems.com/o/prototyping-technician-mfd-12": "Prototyping Technician (m/f/d)",
     "https://career.quantum-systems.com/o/cloud-security-engineer-mfd": "Cloud Security Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-security-manager-mfd-3": "Corporate Security Manager (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-security-manager-mfd-quantum-frontline-industries": "Corporate Security Manager (m/f/d) - Quantum Frontline Industries",
@@ -251,7 +252,6 @@
     "https://career.quantum-systems.com/o/computer-vision-ai-engineer-interceptor-cuas-mfd-3": "Computer Vision & AI Engineer - Interceptor C\u2011UAS (m/f/d)",
     "https://career.quantum-systems.com/o/development-engineer-production-automated-testing-fmd": "Development Engineer Production \u2013 Automated Testing (f/m/d)",
     "https://career.quantum-systems.com/o/embedded-software-engineer-n3xt-mfd": "Embedded Software Engineer - N3XT (m/f/d)",
-    "https://career.quantum-systems.com/o/flight-control-automation-engineer-mfd": "Flight Control Automation Engineer (m/f/d)",
     "https://career.quantum-systems.com/o/initiativbewerbung": "Unsolicited application (m/f/d)",
     "https://career.quantum-systems.com/o/intern-machine-learning-12-months-mfd": "Intern - Machine Learning 12 months (m/f/d)",
     "https://career.quantum-systems.com/o/internworking-student-process-management-mfd": "Intern/Working Student Process Management (m/f/d)",
@@ -489,11 +489,6 @@
     "https://careers.ti.com/en/sites/CX/job/25020473/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020544/": "Data Center Power Module Technologist m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020603/": "Validation Engineer - Early Career m/f/d"
-  },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998": "HPC Customer Workload Optimization Engineer (f/m/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -1118,7 +1113,8 @@
     "https://jobs.nvidia.com/careers/job/893382452913-senior-software-and-system-architect-remote-france?domain=nvidia.com": "Senior Software And System Architect Remote France"
   },
   "OHB System AG": {
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9230?c=career-ohb": "Head of Department (m/f/d) Mission Engineering & Peformance",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9230?c=career-ohb": "Abteilungsleiter:in (m/w/d) Mission Engineering & Peformance",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9229?c=career-ohb": "Head of Department (m/f/d) System Architecture, Management & Verification",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9228?c=career-ohb": "Head of Division (m/f/d) Avionics & Electrical Engineering",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9227?c=career-ohb": "Head of Division (m/f/d) Systems Engineering",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8219?c=career-ohb": "AIT/ EVT Technician (m/f/d)",
