@@ -116,7 +116,6 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4995751101": "Lead After-Sales Commercial & Service Supply (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4995796101": "Lead Customer Hub & Local Service Operations (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4995801101": "Lead Service Engineering - Integrated Product Support & Field Service Engineering (m/f/d)",
-    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4998863101": "People Analytics & AI Optimization Expert (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5040033101": "Production Technician (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5014633101": "Senior Deployment Engineer (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5079063101": "Senior Procurement Manager,  ARX Industries (m/f/d)",
@@ -161,9 +160,9 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/infrastructure-cloud-lead-mfd": "Infrastructure & Cloud Lead (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-seeker-systems-engineer-eoir-radar-fmd": "Senior Seeker Systems Engineer (EO/IR & Radar) (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/capture-manager-mfd": "Capture Manager (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/senior-sensor-systems-architect-ground-based-detection-fmd": "Senior Sensor Systems Architect \u2013 Ground-Based Detection (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-propulsion-performance-engineer-mfd": "Senior Propulsion & Performance Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/growth-manager-baltics-mfd": "Growth Manager - BALTICS (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/senior-sensor-systems-architect-ground-based-detection-fmd": "Senior Sensor Systems Architect \u2013 Ground-Based Detection (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/aircraft-designer-mfd": "Aircraft Designer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/uav-systems-engineer-propulsion-actuation-mfd": "UAV Systems Engineer - Propulsion & Actuation (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/field-support-manager-land-domain-mfd": "Field Support Manager - Land Domain (m/f/d)",
@@ -266,8 +265,8 @@
     "https://career.quantum-systems.com/o/logistikmitarbeiter-mfd-ugv": "Logistics Technician (m/f/d) - UGV",
     "https://career.quantum-systems.com/o/operational-buyer-mfd-3": "Operational Buyer   (m/f/d)",
     "https://career.quantum-systems.com/o/order-processing-and-export-manager-mfd-5": "Order Processing and Export Manager (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-engineer-mfd-ugv": "Quality Engineer (m/f/d) - UGV"
+    "https://career.quantum-systems.com/o/production-quality-specialist-mfd-counter": "Production Quality Specialist (m/f/d) - Counter",
+    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)"
   },
   "Qualcomm": {
     "https://careers.qualcomm.com/careers/job/446721587832-account-manager-m-f-d-robotics-europe-munich-germany?domain=qualcomm.com": "Account Manager M F D Robotics Europe Munich Germany",
@@ -480,11 +479,6 @@
     "https://careers.ti.com/en/sites/CX/job/25020473/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020544/": "Data Center Power Module Technologist m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020603/": "Validation Engineer - Early Career m/f/d"
-  },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998": "HPC Customer Workload Optimization Engineer (f/m/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
@@ -1021,18 +1015,6 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-projekt-management-technologie-entwicklung-all-genders/": "Praktikum Projekt Management - Technologie & Entwicklung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/fpga-/-embedded-software-engineer-all-genders-emosys-gmbh/": "FPGA / Embedded Software Engineer (all genders) - eMoSys GmbH",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/power-electronics-engineer-all-genders-emosys-gmbh/": "Power Electronics Engineer (all genders) - eMoSys GmbH"
-  },
-  "Cariad": {
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333/": "AI Platform Engineer (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433/": "Data Governance Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533/": "AI FinOps Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-Advanced-Clustering-of-Road-Condition-Data-%28fmd%29-85053/1466786633/": "Internship - Advanced Clustering of Road Condition Data (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)"
   },
   "NavVis": {
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5059150101": "Business Development Specialist",
