@@ -136,7 +136,6 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4975306101": "Staff Firmware Engineer (m/f/d), Platform R&D",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4999879101": "Staff Safety Engineer (m/f/d) Safety Engineering",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4877805101": "Staff Site Reliability Engineer (m/f/d)",
-    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5024800101": "Technical Program Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4967694101": "Tender Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5047129101": "Trade Compliance Specialist (m/f/d)"
   },
@@ -481,6 +480,11 @@
     "https://careers.ti.com/en/sites/CX/job/25020473/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020544/": "Data Center Power Module Technologist m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020603/": "Validation Engineer - Early Career m/f/d"
+  },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998": "HPC Customer Workload Optimization Engineer (f/m/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
