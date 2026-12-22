@@ -3,6 +3,7 @@
     "https://helsing.ai/jobs/4953387101?gh_jid=4953387101": "AI Research Engineer - GPU Simulation",
     "https://helsing.ai/jobs/5028719101?gh_jid=5028719101": "AI Research Engineer - ML & Signal Processing",
     "https://helsing.ai/jobs/5028731101?gh_jid=5028731101": "AI Research Engineer - Reinforcement Learning",
+    "https://helsing.ai/jobs/5082081101?gh_jid=5082081101": "AI Research Engineer - Space",
     "https://helsing.ai/jobs/4941957101?gh_jid=4941957101": "AI Research Intern (PhD) \u2013 3D Computer Vision",
     "https://helsing.ai/jobs/5056839101?gh_jid=5056839101": "Associate Director - Air Defence",
     "https://helsing.ai/jobs/5044683101?gh_jid=5044683101": "Associate Programme Manager - Air Defence",
@@ -73,8 +74,8 @@
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5047139101?gh_jid=5047139101": "Simulation Backend Engineer",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -153,7 +154,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-industrial-engineering-mfd": "Senior Industrial Engineering (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/manufacturing-engineer-mfd": "Manufacturing Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/production-planner-mfd": "Production Planner (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/internship-business-development-capture-management-mfd": "Internship Business Development & Capture Management (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/cyber-security-engineer-mfd": "Cyber Security Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/business-apps-automation-lead-mfd": "Business apps & Automation Lead (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-software-engineer-hardware-in-the-loop-systems-mfd": "Senior Software Engineer, Hardware-in-the-Loop Systems (m/f/d)",
@@ -373,6 +373,7 @@
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042679101": "Working Student Finance (m/w/d)\t "
   },
   "Siemens": {
+    "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533310": "Elektrotechnik Ingenieur (w/m/d) f\u00fcr Inbetriebnahmen in der Energieversorgung",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532838": "Application Engineer - NX CAM (F/M/D)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531415": "Software Engineer",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529803": "Projektleiter/Bauingenieur (w/m/d) im Stahlbau",
