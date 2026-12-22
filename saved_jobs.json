@@ -73,8 +73,8 @@
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5047139101?gh_jid=5047139101": "Simulation Backend Engineer",
-    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -1119,6 +1119,10 @@
     "https://jobs.nvidia.com/careers/job/893398750103-robotics-business-development-manager-germany-munich?domain=nvidia.com": "Robotics Business Development Manager Germany Munich"
   },
   "OHB System AG": {
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8551?c=career-ohb": "insert title of the position (m/f/d)",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8550?c=career-ohb": "(Senior) Technische Leiter:in (m/w/d) Gesamtsysteme Aufkl\u00e4rung und Fr\u00fchwarnsysteme",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8548?c=career-ohb": "(Senior) Projektleiter:in (m/w/d) Satellitensysteme Aufkl\u00e4rung und Fr\u00fchwarnsysteme",
+    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8547?c=career-ohb": "(Senior) Projektleiter:in (m/w/d) Gesamtsysteme Aufkl\u00e4rung und Fr\u00fchwarnsysteme",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9221?c=career-ohb": "Quantum Systems Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9220?c=career-ohb": "Project Manager Quantum Systems & Missions (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/9177?c=career-ohb": "Thermal Ingenieur:in (m/w/d)",
@@ -1161,10 +1165,6 @@
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8772?c=career-ohb": "Mechanisms, Mechatronics and Robotics Engineer (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7984?c=career-ohb": "Project Controlling and Contracts Manager:in (m/w/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7955?c=career-ohb": "Linux IT System Administrator:in (m/w/d)",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8551?c=career-ohb": "insert title of the position (m/f/d)",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8550?c=career-ohb": "(Senior) Technische Leiter:in (m/w/d) Gesamtsysteme Aufkl\u00e4rung und Fr\u00fchwarnsysteme",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8548?c=career-ohb": "(Senior) Projektleiter:in (m/w/d) Satellitensysteme Aufkl\u00e4rung und Fr\u00fchwarnsysteme",
-    "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/8547?c=career-ohb": "(Senior) Projektleiter:in (m/w/d) Gesamtsysteme Aufkl\u00e4rung und Fr\u00fchwarnsysteme",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/7255?c=career-ohb": "Students (working students, internships, thesis) unsolicited (m/f/d)",
     "https://career-ohb.csod.com/ux/ats/careersite/4/home/requisition/5847?c=career-ohb": "Employees (m/f/d) unsolicited"
   },
