@@ -153,8 +153,8 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-industrial-engineering-mfd": "Senior Industrial Engineering (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/manufacturing-engineer-mfd": "Manufacturing Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/production-planner-mfd": "Production Planner (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/cyber-security-engineer-mfd": "Cyber Security Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/internship-business-development-capture-management-mfd": "Internship Business Development & Capture Management (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/cyber-security-engineer-mfd": "Cyber Security Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/business-apps-automation-lead-mfd": "Business apps & Automation Lead (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-software-engineer-hardware-in-the-loop-systems-mfd": "Senior Software Engineer, Hardware-in-the-Loop Systems (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/infrastructure-cloud-lead-mfd": "Infrastructure & Cloud Lead (m/f/d)",
@@ -163,7 +163,6 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-propulsion-performance-engineer-mfd": "Senior Propulsion & Performance Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/growth-manager-baltics-mfd": "Growth Manager - BALTICS (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-sensor-systems-architect-ground-based-detection-fmd": "Senior Sensor Systems Architect \u2013 Ground-Based Detection (f/m/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/aircraft-designer-mfd": "Aircraft Designer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/uav-systems-engineer-propulsion-actuation-mfd": "UAV Systems Engineer - Propulsion & Actuation (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/field-support-manager-land-domain-mfd": "Field Support Manager - Land Domain (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/controls-engineer-gis-ground-infrastructure-system-mfd": "Controls Engineer - GIS (Ground Infrastructure System) (m/f/d)",
@@ -1015,6 +1014,18 @@
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/praktikum-projekt-management-technologie-entwicklung-all-genders/": "Praktikum Projekt Management - Technologie & Entwicklung (all genders)",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/fpga-/-embedded-software-engineer-all-genders-emosys-gmbh/": "FPGA / Embedded Software Engineer (all genders) - eMoSys GmbH",
     "https://www.mtu.de/de/karriere/jobboerse/stellenanzeige/power-electronics-engineer-all-genders-emosys-gmbh/": "Power Electronics Engineer (all genders) - eMoSys GmbH"
+  },
+  "Cariad": {
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333/": "AI Platform Engineer (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433/": "Data Governance Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533/": "AI FinOps Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-Advanced-Clustering-of-Road-Condition-Data-%28fmd%29-85053/1466786633/": "Internship - Advanced Clustering of Road Condition Data (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)"
   },
   "NavVis": {
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5059150101": "Business Development Specialist",
