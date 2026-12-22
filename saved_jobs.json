@@ -262,13 +262,13 @@
     "https://career.quantum-systems.com/o/demand-planner-direct-materials-mfd": "Demand Planner Direct Materials  (m/f/d)",
     "https://career.quantum-systems.com/o/fahrer-mfd-quantum-frontline-industries": "Driver (m/f/d) - Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/hse-manager-mfd": "HSE Manager (m/f/d)",
-    "https://career.quantum-systems.com/o/junior-technical-buyer-production-equipment-indirect-procurement-mwd": "Junior Technical Buyer- Production Equipment & Indirect Procurement (m/w/d)",
     "https://career.quantum-systems.com/o/lager-logistikmitarbeiter-fmd-10": "Lager-/Logistikmitarbeiter (f/m/d)",
     "https://career.quantum-systems.com/o/logistikmitarbeiter-mfd-ugv": "Logistics Technician (m/f/d) - UGV",
     "https://career.quantum-systems.com/o/operational-buyer-mfd-3": "Operational Buyer   (m/f/d)",
     "https://career.quantum-systems.com/o/order-processing-and-export-manager-mfd-5": "Order Processing and Export Manager (m/f/d)",
     "https://career.quantum-systems.com/o/production-quality-technician-mfd": "Production Quality Technician (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)"
+    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)",
+    "https://career.quantum-systems.com/o/quality-engineer-mfd-ugv": "Quality Engineer (m/f/d) - UGV"
   },
   "Qualcomm": {
     "https://careers.qualcomm.com/careers/job/446721587832-account-manager-m-f-d-robotics-europe-munich-germany?domain=qualcomm.com": "Account Manager M F D Robotics Europe Munich Germany",
@@ -447,12 +447,13 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterrandin-%28wmd%29-Ortung-von-Z%C3%BCgen-mit-dem-zuk%C3%BCnftigen-mobilen-Kommunikationssystem/1464945033/": "Oberpfaffenhofen Masterrandin (wmd) Ortung von Z\u00fcgen mit dem zuk\u00fcnftigen mobilen Kommunikationssystem",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Informationstechnikerin%2C-Informatikerin-%28wmd%29-IT-Security-Engineering/1438268333/": "Oberpfaffenhofen Informationstechnikerin, Informatikerin (wmd) IT Security Engineering",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-SDR-Prototypen-Entwicklung-f%C3%BCr-Funk-und-%C3%9Cberwachungssysteme/1459558533/": "Oberpfaffenhofen Ingenieurin (wmd) SDR Prototypen Entwicklung f\u00fcr Funk und \u00dcberwachungssysteme",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-SDR-Prototype-Development-for-CommunicationSurveillance-Systems/1459558633/": "Oberpfaffenhofen Engineer (fmd) SDR Prototype Development for CommunicationSurveillance Systems"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-SDR-Prototype-Development-for-CommunicationSurveillance-Systems/1459558633/": "Oberpfaffenhofen Engineer (fmd) SDR Prototype Development for CommunicationSurveillance Systems",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Physikerin-%28wmd%29-Messung-von-Kondensstreifen-neuer-Antriebe/1468529133/": "Oberpfaffenhofen Physikerin (wmd) Messung von Kondensstreifen neuer Antriebe"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
     "https://hive-robotics.jobs.personio.com/job/2787195": "Founding Sales Lead (m/f/d)",
-    "https://hive-robotics.jobs.personio.com/job/2925904": "Strategy & Finance Associate (m/f/d)",
+    "https://hive-robotics.jobs.personio.com/job/2925904": "Strategic Finance Associate (m/f/d)",
     "https://hive-robotics.jobs.personio.com/job/2599098": "Teamassistenz (m/w/d) - Teilzeit, M\u00fcnchen"
   },
   "Texas Instruments": {
@@ -1022,8 +1023,8 @@
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533/": "AI FinOps Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-Advanced-Clustering-of-Road-Condition-Data-%28fmd%29-85053/1466786633/": "Internship - Advanced Clustering of Road Condition Data (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)"
@@ -1044,6 +1045,7 @@
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4714167101": "Senior Security Engineer (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4809045101": "Senior Software Engineer, 3D Perception (C++ and Python) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4835172101": "Senior Software Engineer Android (Kotlin) (F/M/D)",
+    "https://job-boards.eu.greenhouse.io/navvis/jobs/5086839101": "Senior Software Engineer \u2013 Linux & C++ (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4840884101": "Software Engineer SLAM (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/5007210101": "Staff Software Engineer - Computer Graphics for the Web (WebGL/WebGPU) (F/M/D)",
     "https://job-boards.eu.greenhouse.io/navvis/jobs/4933317101": "Team Lead Embedded Software (F/M/D)",
