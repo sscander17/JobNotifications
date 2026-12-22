@@ -72,8 +72,9 @@
     "https://helsing.ai/jobs/5042583101?gh_jid=5042583101": "Senior Systems Engineer - Mission System Compute Platform",
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
-    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
+    "https://helsing.ai/jobs/5047139101?gh_jid=5047139101": "Simulation Backend Engineer",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -192,7 +193,6 @@
     "https://career.quantum-systems.com/o/c-uas-training-demo-expert-mfd": "C-UAS Training & Demo Expert (m/f/d)",
     "https://career.quantum-systems.com/o/customer-solution-manager-mfd-5": "Customer Solution Manager (m/f/d)",
     "https://career.quantum-systems.com/o/solution-architect-unmanned-systems-mfd": "Solution Architect - Unmanned Systems (m/f/d)",
-    "https://career.quantum-systems.com/o/training-manager-mfd-18": "Training Manager (m/f/d)",
     "https://career.quantum-systems.com/o/electrical-technician-mfd": "Electrical Technician (m/f/d)",
     "https://career.quantum-systems.com/o/hardware-electronics-engineer-mfd-droneport": "Hardware Electronics Engineer (m/f/d) - Droneport",
     "https://career.quantum-systems.com/o/in-field-service-technician-mfd-1": "In-Field Service Technician (m/f/d)",
@@ -259,6 +259,7 @@
     "https://career.quantum-systems.com/o/working-student-software-engineering-mfd": "Working Student - Software Engineering (m/f/d)",
     "https://career.quantum-systems.com/o/working-student-intern-product-management-air-domain-mfd": "Working Student / Intern - Product Management, Air Domain (m/f/d)",
     "https://career.quantum-systems.com/o/working-student-intern-industrialization-land-ugv-mfd": "Working Student / Intern \u2013 Industrialization Land / UGV (m/f/d)",
+    "https://career.quantum-systems.com/o/data-process-expert-operational-excellence-mwd": "Data & Process Expert \u2013 Operational Excellence (m/w/d)",
     "https://career.quantum-systems.com/o/demand-planner-direct-materials-mfd": "Demand Planner Direct Materials  (m/f/d)",
     "https://career.quantum-systems.com/o/fahrer-mfd-quantum-frontline-industries": "Driver (m/f/d) - Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/hse-manager-mfd": "HSE Manager (m/f/d)",
@@ -267,8 +268,7 @@
     "https://career.quantum-systems.com/o/operational-buyer-mfd-3": "Operational Buyer   (m/f/d)",
     "https://career.quantum-systems.com/o/order-processing-and-export-manager-mfd-5": "Order Processing and Export Manager (m/f/d)",
     "https://career.quantum-systems.com/o/production-quality-technician-mfd": "Production Quality Technician (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)",
-    "https://career.quantum-systems.com/o/quality-engineer-mfd-ugv": "Quality Engineer (m/f/d) - UGV"
+    "https://career.quantum-systems.com/o/quality-control-technician-mfd-4": "Quality Control Technician (m/f/d)"
   },
   "Qualcomm": {
     "https://careers.qualcomm.com/careers/job/446721587832-account-manager-m-f-d-robotics-europe-munich-germany?domain=qualcomm.com": "Account Manager M F D Robotics Europe Munich Germany",
@@ -448,7 +448,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Informationstechnikerin%2C-Informatikerin-%28wmd%29-IT-Security-Engineering/1438268333/": "Oberpfaffenhofen Informationstechnikerin, Informatikerin (wmd) IT Security Engineering",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-SDR-Prototypen-Entwicklung-f%C3%BCr-Funk-und-%C3%9Cberwachungssysteme/1459558533/": "Oberpfaffenhofen Ingenieurin (wmd) SDR Prototypen Entwicklung f\u00fcr Funk und \u00dcberwachungssysteme",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmd%29-SDR-Prototype-Development-for-CommunicationSurveillance-Systems/1459558633/": "Oberpfaffenhofen Engineer (fmd) SDR Prototype Development for CommunicationSurveillance Systems",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Physikerin-%28wmd%29-Messung-von-Kondensstreifen-neuer-Antriebe/1468529133/": "Oberpfaffenhofen Physikerin (wmd) Messung von Kondensstreifen neuer Antriebe"
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Physikerin-%28wmd%29-Messung-von-Kondensstreifen-neuer-Antriebe/1468529133/": "Oberpfaffenhofen Physikerin (wmd) Messung von Kondensstreifen neuer Antriebe",
+    "https://jobs.dlr.de/job/Oberpfaffenhofen-Physikerin-%28wmd%29-Messung-von-Partikelvorl%C3%A4ufern-aus-neuartigen-Flugzeugantrieben/1468570933/": "Oberpfaffenhofen Physikerin (wmd) Messung von Partikelvorl\u00e4ufern aus neuartigen Flugzeugantrieben"
   },
   "Hive Robotics": {
     "https://hive-robotics.jobs.personio.com/job/2884698": "Finance Manager (m/f/d)",
