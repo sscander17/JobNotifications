@@ -216,7 +216,6 @@
     "https://career.quantum-systems.com/o/group-accountant-mfd-4": "Group Accountant (m/f/d)",
     "https://career.quantum-systems.com/o/hr-generalist-mfd-quantum-frontline-industries": "HR Generalist (m/f/d) - Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/junior-buchhalter-mfd-quantum-frontline-industries": "Junior Accountant (m/f/d) - Quantum Frontline Industries",
-    "https://career.quantum-systems.com/o/office-manager-mfd-6": "Office Manager (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-mfd-air-land-sea": "Product Manager (m/f/d) \u2013 Air, Land & Sea",
     "https://career.quantum-systems.com/o/product-manager-edge-ai-swarming-mfd": "Product Manager - Edge AI & Swarming (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-autonomous-trucking-mfd-1": "Product Manager Autonomous Trucking (m/f/d)",
@@ -373,6 +372,7 @@
     "https://job-boards.eu.greenhouse.io/alpineeagle/jobs/5042679101": "Working Student Finance (m/w/d)\t "
   },
   "Siemens": {
+    "https://jobs.siemens.com/en_US/externaljobs/JobDetail/534050": "Senior Software Engineer \u2013 Data Infrastructure (f/m/d)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/533310": "Elektrotechnik Ingenieur (w/m/d) f\u00fcr Inbetriebnahmen in der Energieversorgung",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/532838": "Application Engineer - NX CAM (F/M/D)",
     "https://jobs.siemens.com/en_US/externaljobs/JobDetail/531415": "Software Engineer",
@@ -395,10 +395,8 @@
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Informationstechnikerin%2C-Informatikerin-%28wmd%29-IT-Security-Engineering/1438268333/": "Oberpfaffenhofen Informationstechnikerin, Informatikerin (wmd) IT Security Engineering",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studierende-der-Natur-oder-Geowissenschaften-%28wmd%29/1453745233/": "Oberpfaffenhofen Studierende der Natur oder Geowissenschaften (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Doktorand-%28wmd%29-Geo-Umweltwissenschaft/1456506433/": "Oberpfaffenhofen Doktorand (wmd) Geo Umweltwissenschaft",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Engineer-%28fmx%29-Adaptive-Optics-Technologies-for-Free-Space-Optical-Communication/1424193233/": "Oberpfaffenhofen Engineer (fmx) Adaptive Optics Technologies for Free Space Optical Communication",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Stellvertretende-K%C3%BCchenleitung-%28wmd%29-Region-S%C3%BCd/1460665233/": "Oberpfaffenhofen Stellvertretende K\u00fcchenleitung (wmd) Region S\u00fcd",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Master-Bachelorarbeit-%28wmd%29-Softwareentwicklung-im-Bereich-Netzwerktechnik/1419814833/": "Oberpfaffenhofen Master Bachelorarbeit (wmd) Softwareentwicklung im Bereich Netzwerktechnik",
-    "https://jobs.dlr.de/job/Oberpfaffenhofen-Ingenieurin-%28wmd%29-Technologien-der-adaptiven-Optik-f%C3%BCr-die-optische-Freiraumkommunikation/1424193133/": "Oberpfaffenhofen Ingenieurin (wmd) Technologien der adaptiven Optik f\u00fcr die optische Freiraumkommunikation",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Masterarbeit-%28wmd%29-Semantisch-orientierte-PHY-Techniken-f%C3%BCr-Kommunikation-in-Drohnenschw%C3%A4rmen/1419818233/": "Oberpfaffenhofen Masterarbeit (wmd) Semantisch orientierte PHY Techniken f\u00fcr Kommunikation in Drohnenschw\u00e4rmen",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Praktikant-%28Geo-%29-Informatik-Softwareentwicklung-und-Datenintegration-%28wmd%29/1462153633/": "Oberpfaffenhofen Praktikant (Geo ) Informatik Softwareentwicklung und Datenintegration (wmd)",
     "https://jobs.dlr.de/job/Oberpfaffenhofen-Studentin-%28wmd%29-Grafik-und-Social-Media/1466929833/": "Oberpfaffenhofen Studentin (wmd) Grafik und Social Media",
@@ -474,6 +472,11 @@
     "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020473/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020544/": "Data Center Power Module Technologist m/f/d"
+  },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998": "HPC Customer Workload Optimization Engineer (f/m/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
