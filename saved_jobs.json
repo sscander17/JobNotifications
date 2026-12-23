@@ -73,8 +73,8 @@
     "https://helsing.ai/jobs/5029985101?gh_jid=5029985101": "(Senior) Systems Engineer V&V \u2013 Land",
     "https://helsing.ai/jobs/4924017101?gh_jid=4924017101": "Senior Systems Safety Engineer - Land",
     "https://helsing.ai/jobs/5047139101?gh_jid=5047139101": "Simulation Backend Engineer",
-    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972086101?gh_jid=4972086101": "Simulation Engineer",
+    "https://helsing.ai/jobs/4981556101?gh_jid=4981556101": "Simulation Engineer",
     "https://helsing.ai/jobs/4972255101?gh_jid=4972255101": "Simulation Engineer - Space",
     "https://helsing.ai/jobs/4347030101?gh_jid=4347030101": "Site Reliability Engineer",
     "https://helsing.ai/jobs/4737931101?gh_jid=4737931101": "Software Engineer",
@@ -185,6 +185,12 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-gnc-engineer-mfd": "Senior GNC Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/drone-technician-mfd": "Drone Technician (m/f/d)"
   },
+  "Samsung": {
+    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Memory-Product-Marketing-Manager--m-f-d-_R109307": "Memory Product Marketing Manager (m/f/d)",
+    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Product-Planning-Manager_R123130": "Product Planning Manager",
+    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Working-Student---Data-Engineering--SQL-Optimization---AI-for-Quality-Analytics--m-f-d-_R122822": "Working Student - Data Engineering, SQL Optimization & AI for Quality Analytics (m/f/d)",
+    "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/Bavaria-Towers-Munich-Germany/Marketing---Account-Manager---Display_R122201": "Marketing & Account Manager - Display (m/f/d)"
+  },
   "Quantum-Systems": {
     "https://career.quantum-systems.com/o/c-uas-training-demo-expert-mfd": "C-UAS Training & Demo Expert (m/f/d)",
     "https://career.quantum-systems.com/o/customer-solution-manager-mfd-5": "Customer Solution Manager (m/f/d)",
@@ -213,10 +219,10 @@
     "https://career.quantum-systems.com/o/senior-real-estate-construction-project-manager-germany-mfd": "(Senior) Real Estate & Construction Project Manager Germany (m/f/d)",
     "https://career.quantum-systems.com/o/bilanzbuchhalter-mfd": "Bilanzbuchhalter (m/f/d)",
     "https://career.quantum-systems.com/o/corporate-development-analyst-mfd": "Corporate Development Analyst (m/f/d)",
-    "https://career.quantum-systems.com/o/executive-assistant-to-the-co-ceos-mfd": "Executive Assistant to the Co-CEOs (m/f/d)",
     "https://career.quantum-systems.com/o/group-accountant-mfd-4": "Group Accountant (m/f/d)",
     "https://career.quantum-systems.com/o/hr-generalist-mfd-quantum-frontline-industries": "HR Generalist (m/f/d) - Quantum Frontline Industries",
     "https://career.quantum-systems.com/o/junior-buchhalter-mfd-quantum-frontline-industries": "Junior Accountant (m/f/d) - Quantum Frontline Industries",
+    "https://career.quantum-systems.com/o/office-manager-mfd-6": "Office Manager (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-edge-ai-swarming-mfd": "Product Manager - Edge AI & Swarming (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-autonomous-trucking-mfd-1": "Product Manager Autonomous Trucking (m/f/d)",
     "https://career.quantum-systems.com/o/product-manager-mission-payload-land-mfd": "Product Manager Mission Payload Land (m/f/d)",
