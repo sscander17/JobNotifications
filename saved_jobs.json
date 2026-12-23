@@ -86,6 +86,7 @@
     "https://helsing.ai/jobs/5028718101?gh_jid=5028718101": "Staff AI Research Engineer -  3D Computer Vision",
     "https://helsing.ai/jobs/4778869101?gh_jid=4778869101": "Staff AI Research Engineer - ML Engineering",
     "https://helsing.ai/jobs/4782364101?gh_jid=4782364101": "Systems Architect - Electronic Warfare",
+    "https://helsing.ai/jobs/5077915101?gh_jid=5077915101": "Systems Architect - Land",
     "https://helsing.ai/jobs/5027572101?gh_jid=5027572101": "Systems Architect - Safe Autonomy, Air Defence",
     "https://helsing.ai/jobs/4995351101?gh_jid=4995351101": "Systems Engineer - Armament Control System",
     "https://helsing.ai/jobs/4995372101?gh_jid=4995372101": "Systems Engineer - Armament Control System Testing",
@@ -134,7 +135,6 @@
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4875188101": "Staff Engineer, Sensor Fusion & Localization (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4975306101": "Staff Firmware Engineer (m/f/d), Platform R&D",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4999879101": "Staff Safety Engineer (m/f/d) Safety Engineering",
-    "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4877805101": "Staff Site Reliability Engineer (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/4967694101": "Tender Manager (m/f/d)",
     "https://job-boards.eu.greenhouse.io/arxroboticsgmbh/jobs/5047129101": "Trade Compliance Specialist (m/f/d)"
   },
@@ -159,8 +159,8 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/infrastructure-cloud-lead-mfd": "Infrastructure & Cloud Lead (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-seeker-systems-engineer-eoir-radar-fmd": "Senior Seeker Systems Engineer (EO/IR & Radar) (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/capture-manager-mfd": "Capture Manager (m/f/d)",
-    "https://tytantechnologiesgmbh.recruitee.com/o/senior-propulsion-performance-engineer-mfd": "Senior Propulsion & Performance Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/growth-manager-baltics-mfd": "Growth Manager - BALTICS (m/f/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/senior-propulsion-performance-engineer-mfd": "Senior Propulsion & Performance Engineer (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-sensor-systems-architect-ground-based-detection-fmd": "Senior Sensor Systems Architect \u2013 Ground-Based Detection (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/uav-systems-engineer-propulsion-actuation-mfd": "UAV Systems Engineer - Propulsion & Actuation (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/field-support-manager-land-domain-mfd": "Field Support Manager - Land Domain (m/f/d)",
@@ -175,6 +175,7 @@
     "https://tytantechnologiesgmbh.recruitee.com/o/growth-manager-dach-mfd": "Growth Manager - DACH (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-project-analyst-business-performance-mfd": "Senior Project Analyst \u2013 Business Performance (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/supply-chain-intern-fmd": "Supply Chain Intern (f/m/d)",
+    "https://tytantechnologiesgmbh.recruitee.com/o/prototyping-drone-technician-fmd": "Prototyping Drone Technician (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/program-manager-fmd": "Program Manager (f/m/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/software-engineering-project-manager-mfd": "Software Engineering Project Manager (m/f/d)",
     "https://tytantechnologiesgmbh.recruitee.com/o/senior-avionics-engineer-mfd": "Senior Avionics Engineer (m/f/d)",
@@ -472,11 +473,6 @@
     "https://careers.ti.com/en/sites/CX/job/25020498/": "Career Accelerator Program - Finance, Accounting, Tax and Treasury m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020473/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020544/": "Data Center Power Module Technologist m/f/d"
-  },
-  "Intel": {
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998": "HPC Customer Workload Optimization Engineer (f/m/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)",
-    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Lab-Operations-Manager--f-m-d-_JR0288047-1": "Lab Operations Manager (f/m/d)"
   },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
