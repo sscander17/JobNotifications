@@ -464,6 +464,10 @@
     "https://careers.ti.com/en/sites/CX/job/25020473/": "Analog IC Design Engineering Intern m/f/d",
     "https://careers.ti.com/en/sites/CX/job/25020544/": "Data Center Power Module Technologist m/f/d"
   },
+  "Intel": {
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/HPC-Customer-Workload-Optimization-Engineer--f-m-d-_JR0289998": "HPC Customer Workload Optimization Engineer (f/m/d) (Fixed-Term)",
+    "https://intel.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich/Research-Scientist-Intern---Graphics--ML--m-f-d-_JR0289481": "Research Scientist Intern - Graphics, ML (m/f/d)"
+  },
   "Engineering Minds Munich": {
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_MissionCore_Flyer_2026-1.pdf": "Explore MissionCore \u2197 Fact Sheet \u2193",
     "https://em-munich.space/wp-content/uploads/2026/09/EMM_HRT_Flyer_2026-1.pdf": "Explore HRT \u2197 Fact Sheet \u2193"
@@ -1002,13 +1006,13 @@
   },
   "Cariad": {
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%B6nsheim-Working-Student-Hardware-Testing-&-Lab-Engineering-%28mfd%29-71297/1460080433/": "Working Student - Hardware Testing & Lab Engineering (m/f/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433/": "Data Governance Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
-    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Platform-Engineer-%28fmd%29-85053/1467235333/": "AI Platform Engineer (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Wolfsburg-Data-Architect-%28fmd%29-38442/1467234033/": "Data Architect (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Berlin-Head-of-AI-Enablement-Hub-%28fmd%29-10587/1467232733/": "Head of AI Enablement Hub (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-FinOps-Manager-%28fmd%29-80807/1467234533/": "AI FinOps Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Data-Governance-Manager-%28fmd%29-85053/1467236433/": "Data Governance Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/M%C3%BCnchen-AI-Governance-&-Lifecycle-Manager-%28fmd%29-80807/1467235033/": "AI Governance & Lifecycle Manager (f/m/d)",
+    "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-AI-Tool-Enablement-Manager-%28fmd%29-85053/1467235733/": "AI Tool Enablement Manager (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Working-Student-Integration-&-Testing-Operations-%28fmd%29-85053/1466765833/": "Working Student - Integration & Testing Operations (f/m/d)",
     "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-App-Store-&-Companion-App-Development-%28mfd%29-85053/1456711733/": "Internship - App Store & Companion App Development (m/f/d)"
   },
